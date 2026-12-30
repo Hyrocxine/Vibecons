@@ -1,23 +1,49 @@
-# Vibecons 0.9.0 Beta
+# Vibecons 0.9.0 Beta 2
 
 Glossy desktop icons, animated hourglasses and polished controls for GNOME.
 
 ![Icon sample from this release](Previews/icons.png)
 
-**Download the attached Vibecons-0.9.0-beta.1.tar.gz from Releases.** GitHub’s automatic source archives contain the masters and build tools. See [BUILD.md](BUILD.md) for rebuilding.
+**[Download Vibecons 0.9.0 Beta 2 for GNOME](https://github.com/Hyrocxine/Vibecons/releases/download/v0.9.0-beta.2/Vibecons-0.9.0-beta.2.tar.gz)** · [Standalone downloads and checksums](https://github.com/Hyrocxine/Vibecons/releases/tag/v0.9.0-beta.2)
 
-This beta includes 745 distinct full-colour designs, 1,835 colour lookup names at nine sizes, 645 symbolic SVGs and 29 Xcursor designs under 112 names. It uses original letter badges for 352 designs in place of unverified brand artwork from the development pack.
+The complete archive includes the installer. GitHub’s automatic source archives contain the masters and build tools. See [BUILD.md](BUILD.md) for rebuilding.
+
+Already using Beta 1? Extract Beta 2 into a fresh directory and run `./install.sh upgrade` from the new Vibecons folder.
+
+## New in Beta 2
+
+Pictorial icons replace the letter tiles. The new designs include a paintbrush-wielding ferret for GIMP, a piston for Steam and a keyboard kitten for kitty. Terminal windows now have amber prompts on black. Gold minimise and green maximise buttons complement the red close button.
+
+![Beta 2 launcher icons and window controls](Previews/launchers.png)
+
+### Classic pointers
+
+The smaller white pointers have a black outline and retain the animated hourglass. Here they are on light and dark backgrounds.
+
+![Cursor samples at two sizes](Previews/cursors.png)
+
+### Gradient wallpapers
+
+Ember, Glacier, Jade, Lagoon, Midnight and Orchid join the two original backgrounds. The standalone collection includes 4K PNGs and scalable SVGs.
+
+![Six gradient backgrounds](Previews/gradients.png)
+
+## Theme coverage
+
+This beta includes 792 distinct full-colour designs, 1,986 colour lookup names at nine sizes, 645 symbolic SVGs and 29 Xcursor designs under 112 names.
+
+### GTK 3 widget samples
 
 ![Light GTK 3 widgets](Previews/GTK3-Light.png)
 ![Dark GTK 3 widgets](Previews/GTK3-Dark.png)
 
-These are native GTK 3 offscreen renders. Both GTK 3.24 and GTK 4.24 parsed the theme files. Full GNOME Shell, Wayland and X11 testing remains open. Please report distribution, GNOME version, scaling and application details with bugs.
+These earlier native GTK 3 renders illustrate the widget styles and predate the Beta 2 window controls. Both GTK 3.24 and GTK 4.24 parsed the theme files. Full GNOME Shell, Wayland and X11 testing remains open. Please report distribution, GNOME version, scaling and application details with bugs.
 
-Light and dark GTK 3, GTK 4 and GNOME Shell styles, the complete Vibecons icon and Xcursor theme and two blue desktop backgrounds. Previews contains the approved design mockups and two native GTK 3 offscreen widget samples named GTK3-Light and GTK3-Dark. App layouts, window buttons and sidebar icons depend on the application.
+Light and dark GTK 3, GTK 4 and GNOME Shell styles, the complete Vibecons icon and Xcursor theme and eight desktop backgrounds. Previews contains the approved design mockups and two native GTK 3 offscreen widget samples named GTK3-Light and GTK3-Dark. App layouts, window buttons and sidebar icons depend on the application.
 
 ## Install as your normal GNOME user
 
-Extract Vibecons-0.9.0-beta.1.tar.gz on Linux on a case-sensitive filesystem. Keep this extracted folder for switching or removing the theme. Run from the folder containing this README with Python 3.9 or newer.
+Extract Vibecons-0.9.0-beta.2.tar.gz on Linux on a case-sensitive filesystem. Keep this extracted folder for switching or removing the theme. Run from the folder containing this README with Python 3.9 or newer.
 
     ./install.sh light
 
@@ -33,7 +59,7 @@ With no arguments the installer only copies the themes, icons, cursors and wallp
 
 * --gtk4 links the variant's extra CSS into ~/.config/gtk-4.0/gtk.css for applications including libadwaita. This user-wide override is experimental. It follows later light/dark selections made with this installer. Existing unrelated CSS is never replaced. To stop using the override independently, remove only the gtk.css symlink pointing to Vibecons. Applications with private themes or sandboxed settings can look different.
 * --shell selects the matching GNOME Shell stylesheet with the User Themes extension installed and enabled. If its schema is unavailable select the Shell style manually. Shell styling varies by GNOME version and dock extension.
-* --wallpaper selects the light and dark SVG backgrounds. Otherwise your desktop background is untouched.
+* --wallpaper selects the original light and dark SVG backgrounds. Choose any of the six gradient variants manually from the installed backgrounds/Vibecons directory. Otherwise your desktop background is untouched.
 
 ## Upgrade and rollback
 

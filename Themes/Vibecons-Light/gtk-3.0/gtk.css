@@ -109,3 +109,16 @@ tooltip, tooltip.background {background:#fff8d7;color:#202e45;border-radius:9px;
 tooltip label {color:#202e45;}
 link, button.link {color:#0064d6;}
 progressbar.horizontal progress { min-height:9px; border:0; } progressbar.vertical progress { min-width:9px; border:0; }
+
+/* Companion controls for the red close button */
+button.titlebutton.minimize, windowcontrols button.minimize,
+button.titlebutton.maximize, windowcontrols button.maximize {
+  min-width:24px; min-height:24px; padding:1px; border-radius:100px;
+  color:#182033; border:1px solid rgba(12,24,36,.56);
+  box-shadow:inset 0 2px 1px rgba(255,255,255,.85), inset 0 -2px 2px rgba(0,0,0,.22),0 1px 2px rgba(0,0,0,.32);
+}
+button.titlebutton.minimize, windowcontrols button.minimize {background-image:linear-gradient(#fffaae,#ffaf08,#c25c00);}
+button.titlebutton.maximize, windowcontrols button.maximize {background-image:linear-gradient(#cbffbf,#16c849,#006934);}
+button.titlebutton.minimize:hover, windowcontrols button.minimize:hover {background-image:linear-gradient(#fffddc,#ffd456,#eb8700);}
+button.titlebutton.maximize:hover, windowcontrols button.maximize:hover {background-image:linear-gradient(#efffea,#4efa69,#008649);}
+windowcontrols button.minimize image, windowcontrols button.maximize image {background:none;color:#182033;box-shadow:none;padding:2px;}

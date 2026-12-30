@@ -10,4 +10,4 @@ Upstream archives
 * https://download.gnome.org/sources/adwaita-icon-theme/51/adwaita-icon-theme-51.0.tar.xz
 * https://download.gnome.org/sources/adwaita-icon-theme-legacy/46/adwaita-icon-theme-legacy-46.2.tar.xz
 
-Cursor reference https://www.rw-designer.com/cursor-set/classic-1 (community classic cursor set). The original Windows cursor files are excluded. Vibecons is independent. Product names and trademarks belong to their owners. Names are used for identification and interoperability. No trademark licence or endorsement is implied. The beta uses original letter badges in place of third-party logo imports.
+Cursor reference https://www.rw-designer.com/cursor-set/classic-1 (community classic cursor set). The original Windows cursor files are excluded. Vibecons is independent. Product names and trademarks belong to their owners. Names are used for identification and interoperability. No trademark licence or endorsement is implied. The pictorial alternatives are unofficial interpretations.

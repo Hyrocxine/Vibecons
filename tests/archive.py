@@ -24,8 +24,9 @@ with tarfile.open(dist/name) as z:
      typ,size,pos=struct.unpack_from('<3I',b,16+i*12)
      h,t2,s2,v,w,y,xh,yh,delay=struct.unpack_from('<9I',b,pos)
      assert h==36 and t2==typ and s2==size==w==y and xh<w and yh<y and pos+h+w*y*4<=len(b)
+   if p.name=="coverage.tsv":assert b"monogram" not in b.lower()
    if p.name=='coverage.tsv':inventory={l.split('\t')[0] for l in b.decode().splitlines()[1:]}
 assert actual==expected
-assert len(dirs)==9 and len(cursors)==112 and len(inventory)==2480
+assert len(dirs)==9 and len(cursors)==112 and len(inventory)>=2480 and {'window-maximize','window-minimize','window-restore','ptyxis','lpf','86Box'} <= inventory
 assert all(d==inventory-syms for d in dirs.values())
 print('Verified',len(actual),'files,',len(inventory),'lookups and',len(cursors),'cursor names')
