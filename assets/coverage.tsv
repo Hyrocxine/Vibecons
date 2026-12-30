@@ -1,0 +1,2481 @@
+Name	Source	Licence
+Alacritty	Vibecons monogram Al	BSD-3-Clause
+Cursor	Vibecons monogram Cu	BSD-3-Clause
+DOSBox	Vibecons monogram DOS	BSD-3-Clause
+FreeCAD	Vibecons monogram Fr	BSD-3-Clause
+Geany	alias geany	BSD-3-Clause
+NotepadNext	Vibecons monogram NN	BSD-3-Clause
+Notepadqq	alias notepadqq	BSD-3-Clause
+PPSSPP	Vibecons monogram Pp	BSD-3-Clause
+QtProject-qtcreator	Vibecons monogram Qtc	BSD-3-Clause
+Snes9x	alias snes9x	BSD-3-Clause
+VirtualBox	Vibecons monogram Vir	BSD-3-Clause
+WezTerm	Vibecons monogram Wez	BSD-3-Clause
+Zoom	Vibecons monogram Zo	BSD-3-Clause
+ZoomLinux	Vibecons monogram Zo	BSD-3-Clause
+ac-adapter	render	BSD-3-Clause
+ac-adapter-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+accessories-calculator	render	BSD-3-Clause
+accessories-calculator-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+accessories-character-map	alias org.gnome.Characters	BSD-3-Clause
+accessories-character-map-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+accessories-dictionary	render	BSD-3-Clause
+accessories-dictionary-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+accessories-text-editor	render	BSD-3-Clause
+accessories-text-editor-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+action-unavailable-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+ada	Vibecons monogram Ad	BSD-3-Clause
+address-book-new	composite x-office-address-book list-add	BSD-3-Clause
+address-book-new-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+airplane-mode-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+airplane-mode-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+aisleriot	alias org.gnome.Aisleriot	BSD-3-Clause
+alacritty	Vibecons monogram Al	BSD-3-Clause
+alarm-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+almalinux	Vibecons monogram Alm	BSD-3-Clause
+alpine	Vibecons monogram Alp	BSD-3-Clause
+alpinelinux	Vibecons monogram Alp	BSD-3-Clause
+android	Vibecons monogram An	BSD-3-Clause
+android-studio	Vibecons monogram AS	BSD-3-Clause
+androidstudio	Vibecons monogram AS	BSD-3-Clause
+ansible	Vibecons monogram Ans	BSD-3-Clause
+antix	Vibecons monogram Ant	BSD-3-Clause
+anydesk	Vibecons monogram Any	BSD-3-Clause
+apache-netbeans	Vibecons monogram Ne	BSD-3-Clause
+apachemaven	Vibecons monogram Ap	BSD-3-Clause
+apl	monogram apl	BSD-3-Clause
+app.devsuite.Ptyxis	alias ptyxis	BSD-3-Clause
+app.zen_browser.zen	Vibecons monogram Zen	BSD-3-Clause
+appimage	Vibecons monogram App	BSD-3-Clause
+applets-screenshooter	alias org.gnome.Screenshot	BSD-3-Clause
+applets-screenshooter-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+application-certificate	composite text-x-generic medal	BSD-3-Clause
+application-certificate-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+application-dart	Vibecons monogram Dar	BSD-3-Clause
+application-exit	composite window-new go-next	BSD-3-Clause
+application-exit-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+application-exit-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+application-exit-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+application-gzip	alias application-zip	BSD-3-Clause
+application-java-archive	Vibecons monogram Jv	BSD-3-Clause
+application-javascript	Vibecons monogram JS	BSD-3-Clause
+application-json	Vibecons monogram Js	BSD-3-Clause
+application-ld+json	Vibecons monogram Js	BSD-3-Clause
+application-msword	alias x-office-document	BSD-3-Clause
+application-pdf	Vibecons monogram PDF	BSD-3-Clause
+application-rss+xml-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+application-sql	alias sql	BSD-3-Clause
+application-toml	Vibecons monogram To	BSD-3-Clause
+application-typescript	Vibecons monogram TS	BSD-3-Clause
+application-vnd.ms-excel	alias x-office-spreadsheet	BSD-3-Clause
+application-vnd.ms-powerpoint	alias x-office-presentation	BSD-3-Clause
+application-vnd.oasis.opendocument.graphics	alias x-office-drawing	BSD-3-Clause
+application-vnd.oasis.opendocument.presentation	alias x-office-presentation	BSD-3-Clause
+application-vnd.oasis.opendocument.spreadsheet	alias x-office-spreadsheet	BSD-3-Clause
+application-vnd.oasis.opendocument.text	alias x-office-document	BSD-3-Clause
+application-vnd.openxmlformats-officedocument.presentationml.presentation	alias x-office-presentation	BSD-3-Clause
+application-vnd.openxmlformats-officedocument.spreadsheetml.sheet	alias x-office-spreadsheet	BSD-3-Clause
+application-vnd.openxmlformats-officedocument.wordprocessingml.document	alias x-office-document	BSD-3-Clause
+application-vnd.sqlite3	Vibecons monogram Sq	BSD-3-Clause
+application-x-7z-compressed	alias application-zip	BSD-3-Clause
+application-x-addon	render	BSD-3-Clause
+application-x-addon-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+application-x-appliance-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+application-x-bittorrent	Vibecons monogram QB	BSD-3-Clause
+application-x-blender	Vibecons monogram Bl	BSD-3-Clause
+application-x-bzip	alias application-zip	BSD-3-Clause
+application-x-cd-image	alias media-optical	BSD-3-Clause
+application-x-compressed-tar	alias application-zip	BSD-3-Clause
+application-x-deb	alias package-x-generic	BSD-3-Clause
+application-x-executable	composite text-x-generic preferences-system	BSD-3-Clause
+application-x-executable-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+application-x-extension	alias application-x-addon	BSD-3-Clause
+application-x-firmware	render	BSD-3-Clause
+application-x-firmware-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+application-x-generic	composite text-x-generic window-new	BSD-3-Clause
+application-x-ipynb+json	Vibecons monogram Jup	BSD-3-Clause
+application-x-java	Vibecons monogram Jv	BSD-3-Clause
+application-x-java-archive	Vibecons monogram Jv	BSD-3-Clause
+application-x-java-class	Vibecons monogram Jv	BSD-3-Clause
+application-x-javascript	Vibecons monogram JS	BSD-3-Clause
+application-x-latex	Vibecons monogram Lat	BSD-3-Clause
+application-x-lua	Vibecons monogram Lu	BSD-3-Clause
+application-x-ms-dos-executable	alias wine	BSD-3-Clause
+application-x-msdos-program	alias wine	BSD-3-Clause
+application-x-msdownload	alias wine	BSD-3-Clause
+application-x-perl	Vibecons monogram Pe	BSD-3-Clause
+application-x-php	Vibecons monogram PHP	BSD-3-Clause
+application-x-python-code	Vibecons monogram Py	BSD-3-Clause
+application-x-rar	alias application-zip	BSD-3-Clause
+application-x-rpm	alias package-x-generic	BSD-3-Clause
+application-x-ruby	Vibecons monogram Rb	BSD-3-Clause
+application-x-sharedlib	composite text-x-generic application-x-addon	BSD-3-Clause
+application-x-sharedlib-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+application-x-shellscript	Vibecons monogram Sh	BSD-3-Clause
+application-x-snes-rom	alias snes9x	BSD-3-Clause
+application-x-sqlite3	Vibecons monogram Sq	BSD-3-Clause
+application-x-tar	alias application-zip	BSD-3-Clause
+application-x-tex	Vibecons monogram Lat	BSD-3-Clause
+application-x-wine-extension-exe	alias wine	BSD-3-Clause
+application-x-xz	alias application-zip	BSD-3-Clause
+application-x-yaml	Vibecons monogram Ya	BSD-3-Clause
+application-x-zstd-compressed-tar	alias application-zip	BSD-3-Clause
+application-xhtml+xml	Vibecons monogram H5	BSD-3-Clause
+application-xml	Vibecons monogram Xm	BSD-3-Clause
+application-yaml	Vibecons monogram Ya	BSD-3-Clause
+application-zip	render	BSD-3-Clause
+applications-accessories	render	BSD-3-Clause
+applications-development	alias org.gnome.Builder	BSD-3-Clause
+applications-engineering	alias applications-utilities	BSD-3-Clause
+applications-engineering-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+applications-games	render	BSD-3-Clause
+applications-games-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+applications-graphics	render	BSD-3-Clause
+applications-graphics-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+applications-internet	alias web-browser	BSD-3-Clause
+applications-multimedia-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+applications-office	alias libreoffice-startcenter	BSD-3-Clause
+applications-other	alias application-x-addon	BSD-3-Clause
+applications-science	render	BSD-3-Clause
+applications-science-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+applications-system	alias preferences-system	BSD-3-Clause
+applications-system-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+applications-utilities	render	BSD-3-Clause
+applications-utilities-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+appointment-missed	composite x-office-calendar window-close	BSD-3-Clause
+appointment-missed-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+appointment-new	composite x-office-calendar list-add	BSD-3-Clause
+appointment-new-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+appointment-soon	composite x-office-calendar org.gnome.clocks	BSD-3-Clause
+appointment-soon-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+aqua	Vibecons monogram Aq	BSD-3-Clause
+arc	Vibecons monogram Arc	BSD-3-Clause
+arch	Vibecons monogram Arch	BSD-3-Clause
+arch-linux	Vibecons monogram Arch	BSD-3-Clause
+archlinux	Vibecons monogram Arch	BSD-3-Clause
+arcolinux	monogram arcolinux	BSD-3-Clause
+ardour	Vibecons monogram Ard	BSD-3-Clause
+arduino	Vibecons monogram Aro	BSD-3-Clause
+arduino-ide	Vibecons monogram Aro	BSD-3-Clause
+aria2	monogram aria2	BSD-3-Clause
+artix	Vibecons monogram Art	BSD-3-Clause
+artixlinux	Vibecons monogram Art	BSD-3-Clause
+asahilinux	Vibecons monogram As	BSD-3-Clause
+assembly	illustrated	BSD-3-Clause
+assemblyscript	Vibecons monogram Ass	BSD-3-Clause
+atom	Vibecons monogram At	BSD-3-Clause
+audacious	illustrated	BSD-3-Clause
+audacity	Vibecons monogram Au	BSD-3-Clause
+audio-card	render	BSD-3-Clause
+audio-card-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-flac	alias audio-x-generic	BSD-3-Clause
+audio-headphones	render	BSD-3-Clause
+audio-headphones-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-headset	alias audio-headphones	BSD-3-Clause
+audio-headset-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-input-microphone-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-mpeg	alias audio-x-generic	BSD-3-Clause
+audio-ogg	alias audio-x-generic	BSD-3-Clause
+audio-speakers	render	BSD-3-Clause
+audio-speakers-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-speakers-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-speakers-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-high	levels	BSD-3-Clause
+audio-volume-high-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-high-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-high-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-low	levels	BSD-3-Clause
+audio-volume-low-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-low-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-low-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-medium	levels	BSD-3-Clause
+audio-volume-medium-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-medium-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-medium-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-muted	composite horn window-close	BSD-3-Clause
+audio-volume-muted-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-muted-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-muted-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-overamplified-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-overamplified-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-volume-overamplified-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+audio-x-flac	alias audio-x-generic	BSD-3-Clause
+audio-x-generic	render	BSD-3-Clause
+audio-x-generic-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+audio-x-mp3	alias audio-x-generic	BSD-3-Clause
+audio-x-vorbis+ogg	alias audio-x-generic	BSD-3-Clause
+audio-x-wav	alias audio-x-generic	BSD-3-Clause
+auth-face-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+auth-fingerprint-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+auth-sim-locked-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+auth-sim-missing-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+auth-sim-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+auth-smartcard-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+avatar-default	render	BSD-3-Clause
+avatar-default-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+awk	monogram awk	BSD-3-Clause
+baobab	alias org.gnome.baobab	BSD-3-Clause
+bash	Vibecons monogram Sh	BSD-3-Clause
+battery	alias battery-full	BSD-3-Clause
+battery-action-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-caution	render	BSD-3-Clause
+battery-caution-charging	composite battery-caution lightning	BSD-3-Clause
+battery-caution-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-caution-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-empty	render	BSD-3-Clause
+battery-empty-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-empty-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-full	render	BSD-3-Clause
+battery-full-charged	composite battery-full emblem-default	BSD-3-Clause
+battery-full-charged-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-full-charging	composite battery-full lightning	BSD-3-Clause
+battery-full-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-full-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-good	render	BSD-3-Clause
+battery-good-charging	composite battery-good lightning	BSD-3-Clause
+battery-good-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-good-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-0-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-0-plugged-in-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-0-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-10-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-10-plugged-in-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-10-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-100-charged-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-100-plugged-in-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-100-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-20-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-20-plugged-in-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-20-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-30-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-30-plugged-in-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-30-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-40-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-40-plugged-in-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-40-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-50-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-50-plugged-in-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-50-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-60-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-60-plugged-in-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-60-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-70-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-70-plugged-in-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-70-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-80-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-80-plugged-in-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-80-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-90-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-90-plugged-in-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-level-90-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-low	render	BSD-3-Clause
+battery-low-charging	composite battery-low lightning	BSD-3-Clause
+battery-low-charging-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-low-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-missing	composite battery-empty dialog-question	BSD-3-Clause
+battery-missing-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+battery-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+bazzite	Vibecons monogram Ba	BSD-3-Clause
+beastie	Vibecons monogram FB	BSD-3-Clause
+binoculars	render	BSD-3-Clause
+bitbucket	Vibecons monogram Bi	BSD-3-Clause
+bittorrent	Vibecons monogram Bit	BSD-3-Clause
+bitwarden	Vibecons monogram Bin	BSD-3-Clause
+blender	Vibecons monogram Bl	BSD-3-Clause
+blender-symbol	Vibecons monogram Bl	BSD-3-Clause
+bluetooth-acquiring-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+bluetooth-active-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+bluetooth-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+bluetooth-disconnected-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+bluetooth-hardware-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+bluetooth-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+bookmark-new	composite user-bookmarks list-add	BSD-3-Clause
+bookmark-new-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+bottles	illustrated	BSD-3-Clause
+brackets	Vibecons monogram Bra	BSD-3-Clause
+brave	Vibecons monogram Br	BSD-3-Clause
+brave-browser	Vibecons monogram Br	BSD-3-Clause
+brave-browser-beta	Vibecons monogram Br	BSD-3-Clause
+brave-browser-nightly	Vibecons monogram Br	BSD-3-Clause
+browserstack	monogram browserstack	BSD-3-Clause
+bsd	Vibecons monogram Bs	BSD-3-Clause
+bun	Vibecons monogram Bu	BSD-3-Clause
+c	Vibecons monogram C	BSD-3-Clause
+cachyos	Vibecons monogram Ca	BSD-3-Clause
+calibre	illustrated	BSD-3-Clause
+call-incoming-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+call-missed-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+call-outgoing-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+call-start	render	BSD-3-Clause
+call-start-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+call-stop	finish call-start	BSD-3-Clause
+call-stop-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+camera-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+camera-hardware-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+camera-photo	render	BSD-3-Clause
+camera-photo-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+camera-switch-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+camera-video	render	BSD-3-Clause
+camera-video-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+camera-web	render	BSD-3-Clause
+camera-web-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+cc.arduino.IDE2	Vibecons monogram Aro	BSD-3-Clause
+centos	Vibecons monogram Ce	BSD-3-Clause
+changes-allow	render	BSD-3-Clause
+changes-allow-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+changes-prevent	render	BSD-3-Clause
+changes-prevent-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+channel-insecure-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+channel-secure-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+chat-message-new-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+checkbox-checked-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+checkbox-mixed-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+checkbox-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+cheese	alias camera-photo	BSD-3-Clause
+chromeos	Vibecons monogram OS	BSD-3-Clause
+chromium	Vibecons monogram Cr	BSD-3-Clause
+chromium-browser	Vibecons monogram Cr	BSD-3-Clause
+cinnamon	Vibecons monogram Ci	BSD-3-Clause
+clearlinux	monogram clearlinux	BSD-3-Clause
+clion	Vibecons monogram Cl	BSD-3-Clause
+clojure	Vibecons monogram Clo	BSD-3-Clause
+cmake	Vibecons monogram Cm	BSD-3-Clause
+cobol	Vibecons monogram Co	BSD-3-Clause
+code	Vibecons monogram VS	BSD-3-Clause
+code-insiders	Vibecons monogram VS	BSD-3-Clause
+code-oss	Vibecons monogram VSC	BSD-3-Clause
+code-url-handler	Vibecons monogram VS	BSD-3-Clause
+codeblocks	Vibecons monogram Cod	BSD-3-Clause
+codium	Vibecons monogram VSC	BSD-3-Clause
+coffeescript	Vibecons monogram Cof	BSD-3-Clause
+color-select-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+colorimeter-colorhug-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+com.bitwarden.desktop	Vibecons monogram Bin	BSD-3-Clause
+com.brave.Browser	Vibecons monogram Br	BSD-3-Clause
+com.calibre_ebook.calibre	alias calibre	BSD-3-Clause
+com.discordapp.Discord	Vibecons monogram Dc	BSD-3-Clause
+com.dosbox.DOSBox	Vibecons monogram DOS	BSD-3-Clause
+com.dosbox_x.DOSBox-X	Vibecons monogram DOS	BSD-3-Clause
+com.getpostman.Postman	Vibecons monogram Pon	BSD-3-Clause
+com.gexperts.Tilix	alias tilix	BSD-3-Clause
+com.github.Swordfish90.cool-retro-term	alias cool-retro-term	BSD-3-Clause
+com.github.dail8859.NotepadNext	Vibecons monogram NN	BSD-3-Clause
+com.github.eneshecan.WhatsAppForLinux	Vibecons monogram Wh	BSD-3-Clause
+com.google.AndroidStudio	Vibecons monogram AS	BSD-3-Clause
+com.google.Chrome	Vibecons monogram Ch	BSD-3-Clause
+com.heroicgameslauncher.hgl	Vibecons monogram Her	BSD-3-Clause
+com.jetbrains.CLion	Vibecons monogram Cl	BSD-3-Clause
+com.jetbrains.DataGrip	Vibecons monogram Dat	BSD-3-Clause
+com.jetbrains.DataSpell	alias dataspell	BSD-3-Clause
+com.jetbrains.GoLand	Vibecons monogram Gol	BSD-3-Clause
+com.jetbrains.IntelliJ-IDEA-Community	Vibecons monogram IJ	BSD-3-Clause
+com.jetbrains.IntelliJ-IDEA-Ultimate	Vibecons monogram IJ	BSD-3-Clause
+com.jetbrains.PhpStorm	Vibecons monogram Ph	BSD-3-Clause
+com.jetbrains.PyCharm-Community	Vibecons monogram PC	BSD-3-Clause
+com.jetbrains.PyCharm-Professional	Vibecons monogram PC	BSD-3-Clause
+com.jetbrains.Rider	Vibecons monogram Ri	BSD-3-Clause
+com.jetbrains.RubyMine	Vibecons monogram Ru	BSD-3-Clause
+com.jetbrains.RustRover	alias rustrover	BSD-3-Clause
+com.jetbrains.WebStorm	Vibecons monogram Web	BSD-3-Clause
+com.microsoft.Edge	Vibecons monogram Edg	BSD-3-Clause
+com.mitchellh.ghostty	Vibecons monogram Gho	BSD-3-Clause
+com.nextcloud.desktopclient.nextcloud	Vibecons monogram Nex	BSD-3-Clause
+com.notepadqq.Notepadqq	alias notepadqq	BSD-3-Clause
+com.obsproject.Studio	Vibecons monogram OBS	BSD-3-Clause
+com.obsproject.Studio-alt	Vibecons monogram OBS	BSD-3-Clause
+com.opera.Opera	Vibecons monogram Op	BSD-3-Clause
+com.rawtherapee.RawTherapee	Vibecons monogram Raw	BSD-3-Clause
+com.slack.Slack	Vibecons monogram Sl	BSD-3-Clause
+com.snes9x.Snes9x	alias snes9x	BSD-3-Clause
+com.spotify.Client	Vibecons monogram Sp	BSD-3-Clause
+com.sublimetext.four	Vibecons monogram ST	BSD-3-Clause
+com.sublimetext.three	Vibecons monogram ST	BSD-3-Clause
+com.transmissionbt.Transmission	alias transmission	BSD-3-Clause
+com.usebottles.bottles	alias bottles	BSD-3-Clause
+com.valvesoftware.Steam	Vibecons monogram Ste	BSD-3-Clause
+com.visualstudio.code	Vibecons monogram VS	BSD-3-Clause
+com.visualstudio.code-insiders	Vibecons monogram VS	BSD-3-Clause
+com.vivaldi.Vivaldi	Vibecons monogram Vi	BSD-3-Clause
+com.vscodium.codium	Vibecons monogram VSC	BSD-3-Clause
+commonlisp	Vibecons monogram Com	BSD-3-Clause
+compass	render	BSD-3-Clause
+computer	render	BSD-3-Clause
+computer-apple-ipad-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+computer-fail	composite computer dialog-error	BSD-3-Clause
+computer-fail-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+computer-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+contact-new	composite avatar-default list-add	BSD-3-Clause
+contact-new-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+content-loading-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+cool-retro-term	illustrated	BSD-3-Clause
+cplusplus	Vibecons monogram C++	BSD-3-Clause
+cpp	Vibecons monogram C++	BSD-3-Clause
+crystal	Vibecons monogram Cry	BSD-3-Clause
+csharp	Vibecons monogram C#	BSD-3-Clause
+css	Vibecons monogram CSS	BSD-3-Clause
+css3	Vibecons monogram CSS	BSD-3-Clause
+cssmodules	Vibecons monogram Cs	BSD-3-Clause
+cursor	Vibecons monogram Cu	BSD-3-Clause
+cursor-editor	Vibecons monogram Cu	BSD-3-Clause
+cyberduck	monogram cyberduck	BSD-3-Clause
+d	Vibecons monogram D	BSD-3-Clause
+darktable	Vibecons monogram Da	BSD-3-Clause
+dart	Vibecons monogram Dar	BSD-3-Clause
+datagrip	Vibecons monogram Dat	BSD-3-Clause
+dataspell	monogram dataspell	BSD-3-Clause
+davinciresolve	Vibecons monogram Dav	BSD-3-Clause
+daytime-sunrise-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+daytime-sunset-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+dbeaver	Vibecons monogram Db	BSD-3-Clause
+debian	Vibecons monogram Deb	BSD-3-Clause
+debian-logo	Vibecons monogram Deb	BSD-3-Clause
+deepin	Vibecons monogram De	BSD-3-Clause
+delphi	Vibecons monogram Del	BSD-3-Clause
+deluge	Vibecons monogram Dee	BSD-3-Clause
+deluge-gtk	Vibecons monogram Dee	BSD-3-Clause
+deno	Vibecons monogram Den	BSD-3-Clause
+dev.warp.Warp-Stable	Vibecons monogram Wa	BSD-3-Clause
+dev.zed.Zed	Vibecons monogram Ze	BSD-3-Clause
+devenv	Vibecons monogram Vis	BSD-3-Clause
+devuan	Vibecons monogram Dev	BSD-3-Clause
+dialog-error	render	BSD-3-Clause
+dialog-error-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+dialog-information	render	BSD-3-Clause
+dialog-information-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+dialog-password	alias changes-prevent	BSD-3-Clause
+dialog-password-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+dialog-question	render	BSD-3-Clause
+dialog-question-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+dialog-warning	render	BSD-3-Clause
+dialog-warning-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+discord	Vibecons monogram Dc	BSD-3-Clause
+display-brightness-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+display-projector-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+distributor-logo-almalinux	Vibecons monogram Alm	BSD-3-Clause
+distributor-logo-alpine	Vibecons monogram Alp	BSD-3-Clause
+distributor-logo-alpinelinux	Vibecons monogram Alp	BSD-3-Clause
+distributor-logo-android	Vibecons monogram An	BSD-3-Clause
+distributor-logo-antix	Vibecons monogram Ant	BSD-3-Clause
+distributor-logo-arch	Vibecons monogram Arch	BSD-3-Clause
+distributor-logo-arch-linux	Vibecons monogram Arch	BSD-3-Clause
+distributor-logo-archlinux	Vibecons monogram Arch	BSD-3-Clause
+distributor-logo-arcolinux	alias arcolinux	BSD-3-Clause
+distributor-logo-artix	Vibecons monogram Art	BSD-3-Clause
+distributor-logo-artixlinux	Vibecons monogram Art	BSD-3-Clause
+distributor-logo-asahilinux	Vibecons monogram As	BSD-3-Clause
+distributor-logo-bazzite	Vibecons monogram Ba	BSD-3-Clause
+distributor-logo-beastie	Vibecons monogram FB	BSD-3-Clause
+distributor-logo-bsd	Vibecons monogram Bs	BSD-3-Clause
+distributor-logo-cachyos	Vibecons monogram Ca	BSD-3-Clause
+distributor-logo-centos	Vibecons monogram Ce	BSD-3-Clause
+distributor-logo-chromeos	Vibecons monogram OS	BSD-3-Clause
+distributor-logo-cinnamon	Vibecons monogram Ci	BSD-3-Clause
+distributor-logo-clearlinux	alias clearlinux	BSD-3-Clause
+distributor-logo-debian	Vibecons monogram Deb	BSD-3-Clause
+distributor-logo-debian-logo	Vibecons monogram Deb	BSD-3-Clause
+distributor-logo-deepin	Vibecons monogram De	BSD-3-Clause
+distributor-logo-devuan	Vibecons monogram Dev	BSD-3-Clause
+distributor-logo-distributor-logo-archlinux	Vibecons monogram Arch	BSD-3-Clause
+distributor-logo-dragonfly	Vibecons monogram Dr	BSD-3-Clause
+distributor-logo-dragonfly-bsd	Vibecons monogram Dr	BSD-3-Clause
+distributor-logo-dragonflybsd	Vibecons monogram Dr	BSD-3-Clause
+distributor-logo-elementary	Vibecons monogram eOS	BSD-3-Clause
+distributor-logo-elementary-os	Vibecons monogram eOS	BSD-3-Clause
+distributor-logo-elementaryos	Vibecons monogram eOS	BSD-3-Clause
+distributor-logo-endeavour	Vibecons monogram En	BSD-3-Clause
+distributor-logo-endeavouros	Vibecons monogram En	BSD-3-Clause
+distributor-logo-fedora	Vibecons monogram Fe	BSD-3-Clause
+distributor-logo-fedora-kinoite	Vibecons monogram Fe	BSD-3-Clause
+distributor-logo-fedora-logo	Vibecons monogram Fe	BSD-3-Clause
+distributor-logo-fedora-silverblue	Vibecons monogram Fe	BSD-3-Clause
+distributor-logo-fedora-workstation	Vibecons monogram Fe	BSD-3-Clause
+distributor-logo-free-bsd	Vibecons monogram FB	BSD-3-Clause
+distributor-logo-freebsd	Vibecons monogram FB	BSD-3-Clause
+distributor-logo-freedos	alias freedos	BSD-3-Clause
+distributor-logo-garuda	Vibecons monogram Ga	BSD-3-Clause
+distributor-logo-garudalinux	Vibecons monogram Ga	BSD-3-Clause
+distributor-logo-gentoo	Vibecons monogram Ge	BSD-3-Clause
+distributor-logo-ghostbsd	Vibecons monogram Gh	BSD-3-Clause
+distributor-logo-gnome	Vibecons monogram GN	BSD-3-Clause
+distributor-logo-gnome-logo	Vibecons monogram GN	BSD-3-Clause
+distributor-logo-gnu-linux	Vibecons monogram Tux	BSD-3-Clause
+distributor-logo-guix	Vibecons monogram Gu	BSD-3-Clause
+distributor-logo-haiku	Vibecons monogram Ha	BSD-3-Clause
+distributor-logo-hyprland	Vibecons monogram Hyp	BSD-3-Clause
+distributor-logo-i3	Vibecons monogram I3	BSD-3-Clause
+distributor-logo-kali	Vibecons monogram Ka	BSD-3-Clause
+distributor-logo-kali-linux	Vibecons monogram Ka	BSD-3-Clause
+distributor-logo-kalilinux	Vibecons monogram Ka	BSD-3-Clause
+distributor-logo-kde	Vibecons monogram Kd	BSD-3-Clause
+distributor-logo-kde-plasma	Vibecons monogram Kd	BSD-3-Clause
+distributor-logo-kubuntu	Vibecons monogram Kub	BSD-3-Clause
+distributor-logo-linux	Vibecons monogram Tux	BSD-3-Clause
+distributor-logo-linux-mint	Vibecons monogram LM	BSD-3-Clause
+distributor-logo-linuxfromscratch	alias linuxfromscratch	BSD-3-Clause
+distributor-logo-linuxlite	Vibecons monogram LL	BSD-3-Clause
+distributor-logo-linuxmint	Vibecons monogram LM	BSD-3-Clause
+distributor-logo-lubuntu	Vibecons monogram Lub	BSD-3-Clause
+distributor-logo-lxqt	Vibecons monogram Lx	BSD-3-Clause
+distributor-logo-manjaro	Vibecons monogram Man	BSD-3-Clause
+distributor-logo-mate	Vibecons monogram Mat	BSD-3-Clause
+distributor-logo-midnightbsd	Vibecons monogram Mi	BSD-3-Clause
+distributor-logo-mint	Vibecons monogram LM	BSD-3-Clause
+distributor-logo-mx	Vibecons monogram Mx	BSD-3-Clause
+distributor-logo-mxlinux	Vibecons monogram Mx	BSD-3-Clause
+distributor-logo-net-bsd	Vibecons monogram NB	BSD-3-Clause
+distributor-logo-netbsd	Vibecons monogram NB	BSD-3-Clause
+distributor-logo-nixos	Vibecons monogram Nix	BSD-3-Clause
+distributor-logo-nobara	Vibecons monogram No	BSD-3-Clause
+distributor-logo-nobaralinux	Vibecons monogram No	BSD-3-Clause
+distributor-logo-ol	Vibecons monogram Or	BSD-3-Clause
+distributor-logo-open-bsd	Vibecons monogram OB	BSD-3-Clause
+distributor-logo-openbsd	Vibecons monogram OB	BSD-3-Clause
+distributor-logo-opensolaris	alias opensolaris	BSD-3-Clause
+distributor-logo-opensuse	Vibecons monogram SUS	BSD-3-Clause
+distributor-logo-opensuse-leap	Vibecons monogram Opp	BSD-3-Clause
+distributor-logo-opensuse-linux	Vibecons monogram SUS	BSD-3-Clause
+distributor-logo-opensuse-logo	Vibecons monogram SUS	BSD-3-Clause
+distributor-logo-opensuse-tumbleweed	Vibecons monogram Open	BSD-3-Clause
+distributor-logo-opensuseleap	Vibecons monogram Opp	BSD-3-Clause
+distributor-logo-opensusetumbleweed	Vibecons monogram Open	BSD-3-Clause
+distributor-logo-oracle-linux	Vibecons monogram Or	BSD-3-Clause
+distributor-logo-oraclelinux	Vibecons monogram Or	BSD-3-Clause
+distributor-logo-parrot	Vibecons monogram Pa	BSD-3-Clause
+distributor-logo-parrotsecurity	Vibecons monogram Pa	BSD-3-Clause
+distributor-logo-plasma	Vibecons monogram Kd	BSD-3-Clause
+distributor-logo-pop	Vibecons monogram Pop	BSD-3-Clause
+distributor-logo-pop-os	Vibecons monogram Pop	BSD-3-Clause
+distributor-logo-popos	Vibecons monogram Pop	BSD-3-Clause
+distributor-logo-postmarketos	Vibecons monogram Post	BSD-3-Clause
+distributor-logo-puffy	Vibecons monogram OB	BSD-3-Clause
+distributor-logo-raspberry-pi-os	Vibecons monogram Ras	BSD-3-Clause
+distributor-logo-raspberrypi	Vibecons monogram Ras	BSD-3-Clause
+distributor-logo-raspbian	Vibecons monogram Ras	BSD-3-Clause
+distributor-logo-red-hat	Vibecons monogram Red	BSD-3-Clause
+distributor-logo-redhat	Vibecons monogram Red	BSD-3-Clause
+distributor-logo-redhat-tux	Vibecons monogram Rex	BSD-3-Clause
+distributor-logo-redhatenterpriselinux	Vibecons monogram Red	BSD-3-Clause
+distributor-logo-rhel	Vibecons monogram Red	BSD-3-Clause
+distributor-logo-rocky	Vibecons monogram Ro	BSD-3-Clause
+distributor-logo-rockylinux	Vibecons monogram Ro	BSD-3-Clause
+distributor-logo-slackware	Vibecons monogram Sla	BSD-3-Clause
+distributor-logo-solus	Vibecons monogram Sol	BSD-3-Clause
+distributor-logo-steam-os	Vibecons monogram Sts	BSD-3-Clause
+distributor-logo-steamos	Vibecons monogram Sts	BSD-3-Clause
+distributor-logo-suse	Vibecons monogram Su	BSD-3-Clause
+distributor-logo-sway	Vibecons monogram Sw	BSD-3-Clause
+distributor-logo-tails	Vibecons monogram Ta	BSD-3-Clause
+distributor-logo-truenas	Vibecons monogram Tr	BSD-3-Clause
+distributor-logo-tux	Vibecons monogram Tux	BSD-3-Clause
+distributor-logo-ubuntu	Vibecons monogram Ub	BSD-3-Clause
+distributor-logo-ubuntu-logo	Vibecons monogram Ub	BSD-3-Clause
+distributor-logo-ubuntu-mate	Vibecons monogram Ubu	BSD-3-Clause
+distributor-logo-ubuntu-studio	Vibecons monogram Ubo	BSD-3-Clause
+distributor-logo-ubuntumate	Vibecons monogram Ubu	BSD-3-Clause
+distributor-logo-ubuntustudio	Vibecons monogram Ubo	BSD-3-Clause
+distributor-logo-void	Vibecons monogram Vo	BSD-3-Clause
+distributor-logo-voidlinux	Vibecons monogram Vo	BSD-3-Clause
+distributor-logo-wayland	Vibecons monogram Way	BSD-3-Clause
+distributor-logo-xfce	Vibecons monogram Xf	BSD-3-Clause
+distributor-logo-xfce4	Vibecons monogram Xf	BSD-3-Clause
+distributor-logo-xorg	alias xorg	BSD-3-Clause
+distributor-logo-xubuntu	Vibecons monogram Xu	BSD-3-Clause
+distributor-logo-zorin	Vibecons monogram Zor	BSD-3-Clause
+distributor-logo-zorin-os	Vibecons monogram Zor	BSD-3-Clause
+distributor-logo-zorinos	Vibecons monogram Zor	BSD-3-Clause
+docker	Vibecons monogram Dk	BSD-3-Clause
+docker-desktop	Vibecons monogram Dk	BSD-3-Clause
+document-edit-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+document-new	composite text-x-generic list-add	BSD-3-Clause
+document-new-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+document-open	composite text-x-generic folder	BSD-3-Clause
+document-open-recent	composite text-x-generic org.gnome.clocks	BSD-3-Clause
+document-open-recent-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+document-open-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+document-page-setup	composite text-x-generic preferences-system	BSD-3-Clause
+document-page-setup-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+document-print	alias printer	BSD-3-Clause
+document-print-preview	composite text-x-generic edit-find	BSD-3-Clause
+document-print-preview-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+document-print-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+document-properties	composite text-x-generic dialog-information	BSD-3-Clause
+document-properties-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+document-revert	composite text-x-generic edit-undo	BSD-3-Clause
+document-revert-rtl	composite text-x-generic edit-redo	BSD-3-Clause
+document-revert-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+document-revert-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+document-revert-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+document-save	alias media-floppy	BSD-3-Clause
+document-save-as	composite text-x-generic media-floppy	BSD-3-Clause
+document-save-as-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+document-save-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+document-send	composite text-x-generic mail-send	BSD-3-Clause
+document-send-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+dolphin-emu	Vibecons monogram Do	BSD-3-Clause
+dolphin-emu-qt2	Vibecons monogram Do	BSD-3-Clause
+dosbox	Vibecons monogram DOS	BSD-3-Clause
+dosbox-staging	Vibecons monogram DOS	BSD-3-Clause
+dosbox-x	Vibecons monogram DOS	BSD-3-Clause
+dosbox_svn	Vibecons monogram DOS	BSD-3-Clause
+dotnet	Vibecons monogram Dot	BSD-3-Clause
+dragonfly	Vibecons monogram Dr	BSD-3-Clause
+dragonfly-bsd	Vibecons monogram Dr	BSD-3-Clause
+dragonflybsd	Vibecons monogram Dr	BSD-3-Clause
+drive-harddisk	render	BSD-3-Clause
+drive-harddisk-ieee1394-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+drive-harddisk-solidstate-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+drive-harddisk-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+drive-harddisk-system-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+drive-harddisk-usb-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+drive-multidisk	composite drive-harddisk drive-harddisk	BSD-3-Clause
+drive-multidisk-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+drive-optical	alias media-optical	BSD-3-Clause
+drive-optical-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+drive-removable-media	render	BSD-3-Clause
+drive-removable-media-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+dropbox	Vibecons monogram Dro	BSD-3-Clause
+duckduckgo	Vibecons monogram Du	BSD-3-Clause
+duckstation	Vibecons monogram Duc	BSD-3-Clause
+duckstation-qt	Vibecons monogram Duc	BSD-3-Clause
+ebook-reader	render	BSD-3-Clause
+eclipse	Vibecons monogram Ec	BSD-3-Clause
+eclipseide	Vibecons monogram Ec	BSD-3-Clause
+edit-clear	render	BSD-3-Clause
+edit-clear-all	alias edit-clear	BSD-3-Clause
+edit-clear-all-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-clear-rtl	direction edit-clear	BSD-3-Clause
+edit-clear-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-clear-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-clear-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+edit-copy	render	BSD-3-Clause
+edit-copy-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-cut	render	BSD-3-Clause
+edit-cut-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-delete	alias user-trash	BSD-3-Clause
+edit-delete-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-find	render	BSD-3-Clause
+edit-find-replace	composite edit-find view-refresh	BSD-3-Clause
+edit-find-replace-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-find-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-paste	render	BSD-3-Clause
+edit-paste-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-redo	direction edit-undo	BSD-3-Clause
+edit-redo-rtl	alias edit-undo	BSD-3-Clause
+edit-redo-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-redo-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+edit-select-all	composite edit-copy emblem-default	BSD-3-Clause
+edit-select-all-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-select-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-undo	render	BSD-3-Clause
+edit-undo-rtl	alias edit-redo	BSD-3-Clause
+edit-undo-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+edit-undo-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+element	Vibecons monogram El	BSD-3-Clause
+elementary	Vibecons monogram eOS	BSD-3-Clause
+elementary-os	Vibecons monogram eOS	BSD-3-Clause
+elementaryos	Vibecons monogram eOS	BSD-3-Clause
+elixir	Vibecons monogram Eli	BSD-3-Clause
+emacs	Vibecons monogram Em	BSD-3-Clause
+emacs-gtk	Vibecons monogram Em	BSD-3-Clause
+emacs-pgtk	Vibecons monogram Em	BSD-3-Clause
+emacsclient	Vibecons monogram Em	BSD-3-Clause
+emblem-default	render	BSD-3-Clause
+emblem-desktop	alias computer	BSD-3-Clause
+emblem-documents	alias text-x-generic	BSD-3-Clause
+emblem-downloads	alias folder-download	BSD-3-Clause
+emblem-favorite	alias starred	BSD-3-Clause
+emblem-generic	alias user-bookmarks	BSD-3-Clause
+emblem-important	alias dialog-warning	BSD-3-Clause
+emblem-important-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+emblem-mail	alias mail-unread	BSD-3-Clause
+emblem-new	alias list-add	BSD-3-Clause
+emblem-package	alias package-x-generic	BSD-3-Clause
+emblem-photos	alias image-x-generic	BSD-3-Clause
+emblem-readonly	alias changes-prevent	BSD-3-Clause
+emblem-shared	composite folder system-users	BSD-3-Clause
+emblem-symbolic-link	alias insert-link	BSD-3-Clause
+emblem-synchronizing	alias view-refresh	BSD-3-Clause
+emblem-system	alias preferences-system	BSD-3-Clause
+emblem-system-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+emblem-unreadable	composite folder window-close	BSD-3-Clause
+emblem-urgent	alias dialog-error	BSD-3-Clause
+emblem-web	alias web-browser	BSD-3-Clause
+emoji-activities-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+emoji-body-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+emoji-flags-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+emoji-food-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+emoji-nature-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+emoji-objects-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+emoji-people-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+emoji-recent-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+emoji-symbols-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+emoji-travel-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+emote-love	render	BSD-3-Clause
+emote-love-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+endeavour	Vibecons monogram En	BSD-3-Clause
+endeavouros	Vibecons monogram En	BSD-3-Clause
+eog	alias image-x-generic	BSD-3-Clause
+epiphany	illustrated	BSD-3-Clause
+erlang	Vibecons monogram Er	BSD-3-Clause
+error-correct-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+evince	Vibecons monogram PDF	BSD-3-Clause
+evolution	alias mail-unread	BSD-3-Clause
+face-angel	render	BSD-3-Clause
+face-angel-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-angry	render	BSD-3-Clause
+face-angry-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-confused-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-cool	render	BSD-3-Clause
+face-cool-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-crying	render	BSD-3-Clause
+face-crying-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-devilish	render	BSD-3-Clause
+face-devilish-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-embarrassed	render	BSD-3-Clause
+face-embarrassed-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-glasses	render	BSD-3-Clause
+face-glasses-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-kiss	render	BSD-3-Clause
+face-kiss-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-laugh	render	BSD-3-Clause
+face-laugh-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-monkey	render	BSD-3-Clause
+face-monkey-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-plain	render	BSD-3-Clause
+face-plain-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-raspberry	render	BSD-3-Clause
+face-raspberry-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-sad	render	BSD-3-Clause
+face-sad-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-shutmouth-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-sick	render	BSD-3-Clause
+face-sick-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-smile	render	BSD-3-Clause
+face-smile-big	render	BSD-3-Clause
+face-smile-big-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-smile-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-smirk	render	BSD-3-Clause
+face-smirk-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-surprise	render	BSD-3-Clause
+face-surprise-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-tired	render	BSD-3-Clause
+face-tired-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-uncertain	render	BSD-3-Clause
+face-uncertain-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-wink	render	BSD-3-Clause
+face-wink-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-worried	render	BSD-3-Clause
+face-worried-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+face-yawn-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+falkon	Vibecons monogram Fa	BSD-3-Clause
+fedora	Vibecons monogram Fe	BSD-3-Clause
+fedora-kinoite	Vibecons monogram Fe	BSD-3-Clause
+fedora-logo	Vibecons monogram Fe	BSD-3-Clause
+fedora-silverblue	Vibecons monogram Fe	BSD-3-Clause
+fedora-workstation	Vibecons monogram Fe	BSD-3-Clause
+ffmpeg	Vibecons monogram Ff	BSD-3-Clause
+file-roller	alias application-zip	BSD-3-Clause
+filezilla	Vibecons monogram Fi	BSD-3-Clause
+find-location-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+firefox	Vibecons monogram Fx	BSD-3-Clause
+firefox-dev	Vibecons monogram FxD	BSD-3-Clause
+firefox-developer	Vibecons monogram FxD	BSD-3-Clause
+firefox-developer-edition	Vibecons monogram FxD	BSD-3-Clause
+firefox-esr	Vibecons monogram Fx	BSD-3-Clause
+firefox-nightly	Vibecons monogram FxN	BSD-3-Clause
+firefoxdeveloperedition	Vibecons monogram FxD	BSD-3-Clause
+firefoxnightly	Vibecons monogram FxN	BSD-3-Clause
+fish	Vibecons monogram Fis	BSD-3-Clause
+fishshell	Vibecons monogram Fis	BSD-3-Clause
+flag	render	BSD-3-Clause
+flathub	Vibecons monogram Fl	BSD-3-Clause
+flatpak	Vibecons monogram Fla	BSD-3-Clause
+fleet	monogram fleet	BSD-3-Clause
+floorp	Vibecons monogram Flo	BSD-3-Clause
+floorp-bin	Vibecons monogram Flo	BSD-3-Clause
+focus-legacy-systray-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+focus-top-bar-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+focus-windows-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder	render	BSD-3-Clause
+folder-bookmarks	composite folder user-bookmarks	BSD-3-Clause
+folder-documents	composite folder text-x-generic	BSD-3-Clause
+folder-documents-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-download	render	BSD-3-Clause
+folder-download-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-drag-accept	composite folder emblem-default	BSD-3-Clause
+folder-drag-accept-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-music	composite folder audio-x-generic	BSD-3-Clause
+folder-music-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-new	composite folder list-add	BSD-3-Clause
+folder-new-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-open	composite folder go-next	BSD-3-Clause
+folder-open-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-pictures	composite folder image-x-generic	BSD-3-Clause
+folder-pictures-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-projects	composite folder applications-utilities	BSD-3-Clause
+folder-projects-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-publicshare	composite folder system-users	BSD-3-Clause
+folder-publicshare-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-remote	composite folder web-browser	BSD-3-Clause
+folder-remote-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-saved-search	composite folder edit-find	BSD-3-Clause
+folder-saved-search-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-templates	composite folder edit-copy	BSD-3-Clause
+folder-templates-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-videos	composite folder video-x-generic	BSD-3-Clause
+folder-videos-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+folder-visiting	composite folder avatar-default	BSD-3-Clause
+folder-visiting-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+font-select-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+font-x-generic	render	BSD-3-Clause
+font-x-generic-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+foot	illustrated	BSD-3-Clause
+format-indent-less	relief GNOME	CC-BY-SA-3.0-US
+format-indent-less-rtl	relief GNOME	CC-BY-SA-3.0-US
+format-indent-less-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-indent-less-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-indent-less-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+format-indent-more	relief GNOME	CC-BY-SA-3.0-US
+format-indent-more-rtl	relief GNOME	CC-BY-SA-3.0-US
+format-indent-more-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-indent-more-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-indent-more-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+format-justify-center	relief GNOME	CC-BY-SA-3.0-US
+format-justify-center-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-justify-fill	render	BSD-3-Clause
+format-justify-fill-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-justify-left	relief GNOME	CC-BY-SA-3.0-US
+format-justify-left-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-justify-right	relief GNOME	CC-BY-SA-3.0-US
+format-justify-right-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-text-bold	relief GNOME	CC-BY-SA-3.0-US
+format-text-bold-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-text-direction-ltr	relief GNOME	CC-BY-SA-3.0-US
+format-text-direction-ltr-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-text-direction-rtl	relief GNOME	CC-BY-SA-3.0-US
+format-text-direction-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-text-direction-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-text-direction-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+format-text-italic	relief GNOME	CC-BY-SA-3.0-US
+format-text-italic-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-text-plaintext-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-text-rich-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-text-strikethrough	relief GNOME	CC-BY-SA-3.0-US
+format-text-strikethrough-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+format-text-underline	relief GNOME	CC-BY-SA-3.0-US
+format-text-underline-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+fortran	Vibecons monogram Fo	BSD-3-Clause
+fr.handbrake.ghb	Vibecons monogram Han	BSD-3-Clause
+free-bsd	Vibecons monogram FB	BSD-3-Clause
+freebsd	Vibecons monogram FB	BSD-3-Clause
+freecad	Vibecons monogram Fr	BSD-3-Clause
+freedos	monogram freedos	BSD-3-Clause
+fsharp	Vibecons monogram Fs	BSD-3-Clause
+gameboy	monogram gameboy	BSD-3-Clause
+gamescope	monogram gamescope	BSD-3-Clause
+garuda	Vibecons monogram Ga	BSD-3-Clause
+garudalinux	Vibecons monogram Ga	BSD-3-Clause
+geany	illustrated	BSD-3-Clause
+geary	alias org.gnome.Geary	BSD-3-Clause
+gedit	alias accessories-text-editor	BSD-3-Clause
+gentoo	Vibecons monogram Ge	BSD-3-Clause
+ghb	Vibecons monogram Han	BSD-3-Clause
+ghostbsd	Vibecons monogram Gh	BSD-3-Clause
+ghostty	Vibecons monogram Gho	BSD-3-Clause
+gimp	Vibecons monogram Gi	BSD-3-Clause
+gimp-2.10	Vibecons monogram Gi	BSD-3-Clause
+gimp-2.99	Vibecons monogram Gi	BSD-3-Clause
+gimp-3	Vibecons monogram Gi	BSD-3-Clause
+gimp-3.0	Vibecons monogram Gi	BSD-3-Clause
+gimp-3.2	Vibecons monogram Gi	BSD-3-Clause
+gimp-wilber	Vibecons monogram Gi	BSD-3-Clause
+git	Vibecons monogram Git	BSD-3-Clause
+gitea	Vibecons monogram Gia	BSD-3-Clause
+gitg	Vibecons monogram Git	BSD-3-Clause
+github	Vibecons monogram GH	BSD-3-Clause
+github-desktop	Vibecons monogram Gip	BSD-3-Clause
+githubdesktop	Vibecons monogram Gip	BSD-3-Clause
+gitkraken	Vibecons monogram Gin	BSD-3-Clause
+gitlab	Vibecons monogram GL	BSD-3-Clause
+gnome	Vibecons monogram GN	BSD-3-Clause
+gnome-boxes	alias org.gnome.Boxes	BSD-3-Clause
+gnome-builder	alias org.gnome.Builder	BSD-3-Clause
+gnome-calculator	alias accessories-calculator	BSD-3-Clause
+gnome-calendar	alias org.gnome.Calendar	BSD-3-Clause
+gnome-chess	alias org.gnome.Chess	BSD-3-Clause
+gnome-clocks	alias org.gnome.clocks	BSD-3-Clause
+gnome-connections	alias org.gnome.Connections	BSD-3-Clause
+gnome-contacts	alias org.gnome.Contacts	BSD-3-Clause
+gnome-control-center	alias preferences-system	BSD-3-Clause
+gnome-disks	alias drive-harddisk	BSD-3-Clause
+gnome-extensions-app	alias org.gnome.Extensions	BSD-3-Clause
+gnome-logo	Vibecons monogram GN	BSD-3-Clause
+gnome-logs	alias org.gnome.Logs	BSD-3-Clause
+gnome-mahjongg	alias org.gnome.Mahjongg	BSD-3-Clause
+gnome-maps	alias org.gnome.Maps	BSD-3-Clause
+gnome-mines	alias org.gnome.Mines	BSD-3-Clause
+gnome-music	alias org.gnome.Music	BSD-3-Clause
+gnome-power-manager-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+gnome-screenshot	alias org.gnome.Screenshot	BSD-3-Clause
+gnome-software	Vibecons monogram Apps	BSD-3-Clause
+gnome-sudoku	alias org.gnome.Sudoku	BSD-3-Clause
+gnome-system-monitor	alias org.gnome.SystemMonitor	BSD-3-Clause
+gnome-terminal	illustrated	BSD-3-Clause
+gnome-terminal-emulator	alias gnome-terminal	BSD-3-Clause
+gnome-terminal-server	alias gnome-terminal	BSD-3-Clause
+gnome-text-editor	alias org.gnome.TextEditor	BSD-3-Clause
+gnome-tweaks	alias org.gnome.tweaks	BSD-3-Clause
+gnome-weather	alias org.gnome.Weather	BSD-3-Clause
+gnu	Vibecons monogram GNU	BSD-3-Clause
+gnu-linux	Vibecons monogram Tux	BSD-3-Clause
+gnu-logo	Vibecons monogram GNU	BSD-3-Clause
+gnubash	Vibecons monogram Sh	BSD-3-Clause
+gnuoctave	Vibecons monogram Oct	BSD-3-Clause
+gnuplot	monogram gnuplot	BSD-3-Clause
+gnuprivacyguard	Vibecons monogram GPG	BSD-3-Clause
+go	Vibecons monogram Goo	BSD-3-Clause
+go-bottom	direction go-last	BSD-3-Clause
+go-bottom-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+go-down	direction go-next	BSD-3-Clause
+go-down-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+go-first	direction go-last	BSD-3-Clause
+go-first-rtl	alias go-last	BSD-3-Clause
+go-first-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+go-first-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+go-home	alias user-home	BSD-3-Clause
+go-home-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+go-jump	alias edit-redo	BSD-3-Clause
+go-jump-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+go-jump-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+go-jump-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+go-last	render	BSD-3-Clause
+go-last-rtl	alias go-first	BSD-3-Clause
+go-last-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+go-last-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+go-next	render	BSD-3-Clause
+go-next-rtl	alias go-previous	BSD-3-Clause
+go-next-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+go-next-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+go-previous	direction go-next	BSD-3-Clause
+go-previous-rtl	alias go-next	BSD-3-Clause
+go-previous-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+go-previous-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+go-top	direction go-last	BSD-3-Clause
+go-top-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+go-up	direction go-next	BSD-3-Clause
+go-up-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+goa-panel-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+godot	Vibecons monogram God	BSD-3-Clause
+godot4	Vibecons monogram God	BSD-3-Clause
+godotengine	Vibecons monogram God	BSD-3-Clause
+gog	Vibecons monogram Gog	BSD-3-Clause
+gogdotcom	Vibecons monogram Gom	BSD-3-Clause
+goland	Vibecons monogram Gol	BSD-3-Clause
+golang	Vibecons monogram Goo	BSD-3-Clause
+google-chrome	Vibecons monogram Ch	BSD-3-Clause
+google-chrome-beta	Vibecons monogram Ch	BSD-3-Clause
+google-chrome-stable	Vibecons monogram Ch	BSD-3-Clause
+google-chrome-unstable	Vibecons monogram Ch	BSD-3-Clause
+gradle	Vibecons monogram Gr	BSD-3-Clause
+graphql	Vibecons monogram Gra	BSD-3-Clause
+groovy	Vibecons monogram Gro	BSD-3-Clause
+guake	illustrated	BSD-3-Clause
+guix	Vibecons monogram Gu	BSD-3-Clause
+gvim	Vibecons monogram Vim	BSD-3-Clause
+haiku	Vibecons monogram Ha	BSD-3-Clause
+handbrake	Vibecons monogram Han	BSD-3-Clause
+haskell	Vibecons monogram Has	BSD-3-Clause
+haxe	Vibecons monogram Hax	BSD-3-Clause
+helix	Vibecons monogram He	BSD-3-Clause
+help-about	alias dialog-information	BSD-3-Clause
+help-about-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+help-browser	alias system-help	BSD-3-Clause
+help-browser-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+help-contents	render	BSD-3-Clause
+help-contents-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+help-faq	alias dialog-question	BSD-3-Clause
+help-faq-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+heroic	Vibecons monogram Her	BSD-3-Clause
+heroicgameslauncher	Vibecons monogram Her	BSD-3-Clause
+horn	render	BSD-3-Clause
+html5	Vibecons monogram H5	BSD-3-Clause
+htop	illustrated	BSD-3-Clause
+htop-256	alias htop	BSD-3-Clause
+humblebundle	Vibecons monogram Hu	BSD-3-Clause
+hx	Vibecons monogram He	BSD-3-Clause
+hyper	Vibecons monogram Hy	BSD-3-Clause
+hyprland	Vibecons monogram Hyp	BSD-3-Clause
+i3	Vibecons monogram I3	BSD-3-Clause
+idea	Vibecons monogram IJ	BSD-3-Clause
+idea-community	Vibecons monogram IJ	BSD-3-Clause
+idea-ultimate	Vibecons monogram IJ	BSD-3-Clause
+idle	Vibecons monogram Py	BSD-3-Clause
+idle3	Vibecons monogram Py	BSD-3-Clause
+image-gif	alias image-x-generic	BSD-3-Clause
+image-jpeg	alias image-x-generic	BSD-3-Clause
+image-loading	composite image-x-generic view-refresh	BSD-3-Clause
+image-loading-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+image-missing	composite image-x-generic dialog-question	BSD-3-Clause
+image-missing-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+image-png	alias image-x-generic	BSD-3-Clause
+image-svg+xml	alias image-x-generic	BSD-3-Clause
+image-webp	alias image-x-generic	BSD-3-Clause
+image-x-generic	render	BSD-3-Clause
+image-x-generic-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+image-x-xcf	Vibecons monogram Gi	BSD-3-Clause
+inkscape	Vibecons monogram In	BSD-3-Clause
+inode-directory	alias folder	BSD-3-Clause
+inode-directory-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+inode-symlink	alias insert-link	BSD-3-Clause
+input-dialpad	render	BSD-3-Clause
+input-dialpad-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+input-gaming	render	BSD-3-Clause
+input-gaming-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+input-keyboard	render	BSD-3-Clause
+input-keyboard-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+input-mouse	render	BSD-3-Clause
+input-mouse-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+input-tablet	render	BSD-3-Clause
+input-tablet-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+input-touchpad	render	BSD-3-Clause
+input-touchpad-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+insert-image	alias image-x-generic	BSD-3-Clause
+insert-image-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+insert-link	render	BSD-3-Clause
+insert-link-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+insert-object	composite text-x-generic org.gnome.Boxes	BSD-3-Clause
+insert-object-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+insert-text	composite text-x-generic font-x-generic	BSD-3-Clause
+insert-text-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+intellijidea	Vibecons monogram IJ	BSD-3-Clause
+internetexplorer	Vibecons monogram Int	BSD-3-Clause
+io.atom.Atom	Vibecons monogram At	BSD-3-Clause
+io.dbeaver.DBeaverCommunity	Vibecons monogram Db	BSD-3-Clause
+io.github.dosbox-staging	Vibecons monogram DOS	BSD-3-Clause
+io.github.htop_dev.htop	alias htop	BSD-3-Clause
+io.github.shiftey.Desktop	Vibecons monogram Gip	BSD-3-Clause
+io.github.ungoogled_software.ungoogled_chromium	Vibecons monogram Un	BSD-3-Clause
+io.github.zen_browser.zen	Vibecons monogram Zen	BSD-3-Clause
+io.gitlab.librewolf-community	Vibecons monogram LW	BSD-3-Clause
+io.lmms.LMMS	Vibecons monogram Lm	BSD-3-Clause
+io.mgba.mGBA	Vibecons monogram Mg	BSD-3-Clause
+io.mpv.Mpv	Vibecons monogram Mp	BSD-3-Clause
+io.neovim.nvim	Vibecons monogram Nv	BSD-3-Clause
+itchdotio	Vibecons monogram It	BSD-3-Clause
+iterm2	Vibecons monogram Ite	BSD-3-Clause
+java	Vibecons monogram Jv	BSD-3-Clause
+javascript	Vibecons monogram JS	BSD-3-Clause
+jellyfin	Vibecons monogram Je	BSD-3-Clause
+jetbrains	Vibecons monogram JB	BSD-3-Clause
+jetbrains-clion	Vibecons monogram Cl	BSD-3-Clause
+jetbrains-datagrip	Vibecons monogram Dat	BSD-3-Clause
+jetbrains-dataspell	alias dataspell	BSD-3-Clause
+jetbrains-goland	Vibecons monogram Gol	BSD-3-Clause
+jetbrains-idea	Vibecons monogram IJ	BSD-3-Clause
+jetbrains-idea-ce	Vibecons monogram IJ	BSD-3-Clause
+jetbrains-idea-ultimate	Vibecons monogram IJ	BSD-3-Clause
+jetbrains-phpstorm	Vibecons monogram Ph	BSD-3-Clause
+jetbrains-pycharm	Vibecons monogram PC	BSD-3-Clause
+jetbrains-pycharm-ce	Vibecons monogram PC	BSD-3-Clause
+jetbrains-rider	Vibecons monogram Ri	BSD-3-Clause
+jetbrains-rubymine	Vibecons monogram Ru	BSD-3-Clause
+jetbrains-rustrover	alias rustrover	BSD-3-Clause
+jetbrains-toolbox	Vibecons monogram JB	BSD-3-Clause
+jetbrains-webstorm	Vibecons monogram Web	BSD-3-Clause
+jetbrainsgateway	monogram jetbrainsgateway	BSD-3-Clause
+joplin	Vibecons monogram Jo	BSD-3-Clause
+json	Vibecons monogram Js	BSD-3-Clause
+julia	Vibecons monogram Ju	BSD-3-Clause
+jupyter	Vibecons monogram Jup	BSD-3-Clause
+kali	Vibecons monogram Ka	BSD-3-Clause
+kali-linux	Vibecons monogram Ka	BSD-3-Clause
+kalilinux	Vibecons monogram Ka	BSD-3-Clause
+kate	Vibecons monogram Kat	BSD-3-Clause
+kde	Vibecons monogram Kd	BSD-3-Clause
+kde-plasma	Vibecons monogram Kd	BSD-3-Clause
+kdenlive	Vibecons monogram Kde	BSD-3-Clause
+kdevelop	Vibecons monogram Kdp	BSD-3-Clause
+keepassxc	Vibecons monogram KP	BSD-3-Clause
+key	render	BSD-3-Clause
+keyboard-brightness-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+kgx	Vibecons monogram >_	BSD-3-Clause
+kitty	Vibecons monogram Ki	BSD-3-Clause
+kitty-terminal	Vibecons monogram Ki	BSD-3-Clause
+kodi	Vibecons monogram Ko	BSD-3-Clause
+konsole	Vibecons monogram Kon	BSD-3-Clause
+kotlin	Vibecons monogram Kot	BSD-3-Clause
+krita	Vibecons monogram Kr	BSD-3-Clause
+kubernetes	Vibecons monogram Ku	BSD-3-Clause
+kubuntu	Vibecons monogram Kub	BSD-3-Clause
+ladybird	Vibecons monogram La	BSD-3-Clause
+lapce	Vibecons monogram Lap	BSD-3-Clause
+latex	Vibecons monogram Lat	BSD-3-Clause
+lazarus	Vibecons monogram Laz	BSD-3-Clause
+less	Vibecons monogram Le	BSD-3-Clause
+libreoffice	alias libreoffice-startcenter	BSD-3-Clause
+libreoffice-base	render	BSD-3-Clause
+libreoffice-calc	alias x-office-spreadsheet	BSD-3-Clause
+libreoffice-draw	alias x-office-drawing	BSD-3-Clause
+libreoffice-impress	alias x-office-presentation	BSD-3-Clause
+libreoffice-math	render	BSD-3-Clause
+libreoffice-startcenter	render	BSD-3-Clause
+libreoffice-writer	alias x-office-document	BSD-3-Clause
+librewolf	Vibecons monogram LW	BSD-3-Clause
+librewolf-bin	Vibecons monogram LW	BSD-3-Clause
+lightbulb	render	BSD-3-Clause
+lightning	render	BSD-3-Clause
+linux	Vibecons monogram Tux	BSD-3-Clause
+linux-mint	Vibecons monogram LM	BSD-3-Clause
+linuxfromscratch	monogram linuxfromscratch	BSD-3-Clause
+linuxlite	Vibecons monogram LL	BSD-3-Clause
+linuxmint	Vibecons monogram LM	BSD-3-Clause
+list-add	render	BSD-3-Clause
+list-add-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+list-drag-handle-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+list-remove	render	BSD-3-Clause
+list-remove-all-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+list-remove-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+lmms	Vibecons monogram Lm	BSD-3-Clause
+location-services-active-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+location-services-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+logseq	Vibecons monogram Lo	BSD-3-Clause
+loupe	alias org.gnome.Loupe	BSD-3-Clause
+lua	Vibecons monogram Lu	BSD-3-Clause
+lubuntu	Vibecons monogram Lub	BSD-3-Clause
+lutris	Vibecons monogram Lut	BSD-3-Clause
+lxqt	Vibecons monogram Lx	BSD-3-Clause
+lxterminal	illustrated	BSD-3-Clause
+mail-attachment	render	BSD-3-Clause
+mail-attachment-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-forward	composite mail-unread go-next	BSD-3-Clause
+mail-forward-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-forward-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+mail-mark-important	composite mail-unread dialog-warning	BSD-3-Clause
+mail-mark-important-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-mark-junk	composite mail-unread user-trash	BSD-3-Clause
+mail-mark-junk-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-mark-notjunk	composite mail-unread emblem-default	BSD-3-Clause
+mail-mark-notjunk-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-mark-read	composite mail-unread emblem-default	BSD-3-Clause
+mail-mark-unread	composite mail-unread starred	BSD-3-Clause
+mail-message-new	composite mail-unread list-add	BSD-3-Clause
+mail-message-new-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-read	render	BSD-3-Clause
+mail-read-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-replied	composite mail-unread edit-undo	BSD-3-Clause
+mail-replied-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-replied-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-replied-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+mail-reply-all	composite mail-unread system-users	BSD-3-Clause
+mail-reply-all-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-reply-all-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-reply-all-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+mail-reply-sender	composite mail-unread avatar-default	BSD-3-Clause
+mail-reply-sender-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-reply-sender-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+mail-send	render	BSD-3-Clause
+mail-send-receive	composite mail-unread view-refresh	BSD-3-Clause
+mail-send-receive-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-send-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mail-signed	composite mail-unread pen	BSD-3-Clause
+mail-signed-verified	composite mail-unread security-high	BSD-3-Clause
+mail-unread	render	BSD-3-Clause
+mail-unread-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mame	Vibecons monogram Ma	BSD-3-Clause
+manjaro	Vibecons monogram Man	BSD-3-Clause
+mark-location	render	BSD-3-Clause
+mark-location-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+markdown	Vibecons monogram Mar	BSD-3-Clause
+mate	Vibecons monogram Mat	BSD-3-Clause
+mate-terminal	Vibecons monogram Mal	BSD-3-Clause
+mathematica	monogram mathematica	BSD-3-Clause
+matlab	Vibecons monogram Mab	BSD-3-Clause
+matrix	Vibecons monogram Max	BSD-3-Clause
+maxthon	Vibecons monogram Maxt	BSD-3-Clause
+md.obsidian.Obsidian	Vibecons monogram Obs	BSD-3-Clause
+me.kozec.syncthingtk	Vibecons monogram Sy	BSD-3-Clause
+medal	render	BSD-3-Clause
+media-eject	render	BSD-3-Clause
+media-eject-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-flash	render	BSD-3-Clause
+media-flash-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-floppy	render	BSD-3-Clause
+media-floppy-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-optical	render	BSD-3-Clause
+media-optical-bd-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-optical-cd-audio-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-optical-cd-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-optical-dvd-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-optical-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-playback-pause	render	BSD-3-Clause
+media-playback-pause-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-playback-start	render	BSD-3-Clause
+media-playback-start-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-playback-stop	render	BSD-3-Clause
+media-playback-stop-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-playlist-consecutive-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-playlist-repeat	render	BSD-3-Clause
+media-playlist-repeat-song-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-playlist-repeat-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-playlist-shuffle	render	BSD-3-Clause
+media-playlist-shuffle-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-record	render	BSD-3-Clause
+media-record-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-removable	alias drive-removable-media	BSD-3-Clause
+media-removable-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-seek-backward	direction media-seek-forward	BSD-3-Clause
+media-seek-backward-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-seek-backward-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+media-seek-forward	render	BSD-3-Clause
+media-seek-forward-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-seek-forward-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+media-skip-backward	direction media-skip-forward	BSD-3-Clause
+media-skip-backward-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-skip-backward-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+media-skip-forward	render	BSD-3-Clause
+media-skip-forward-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-skip-forward-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+media-tape	render	BSD-3-Clause
+media-tape-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-view-subtitles-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+media-zip-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mgba	Vibecons monogram Mg	BSD-3-Clause
+mgba-qt	Vibecons monogram Mg	BSD-3-Clause
+micro	monogram micro	BSD-3-Clause
+microphone	render	BSD-3-Clause
+microphone-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+microphone-hardware-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+microphone-sensitivity-high	levels	BSD-3-Clause
+microphone-sensitivity-high-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+microphone-sensitivity-low	levels	BSD-3-Clause
+microphone-sensitivity-low-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+microphone-sensitivity-medium	levels	BSD-3-Clause
+microphone-sensitivity-medium-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+microphone-sensitivity-muted	composite microphone window-close	BSD-3-Clause
+microphone-sensitivity-muted-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+microsoft-edge	Vibecons monogram Edg	BSD-3-Clause
+microsoft-edge-beta	Vibecons monogram Edg	BSD-3-Clause
+microsoft-edge-dev	Vibecons monogram Edg	BSD-3-Clause
+microsoft-edge-stable	Vibecons monogram Edg	BSD-3-Clause
+midnightbsd	Vibecons monogram Mi	BSD-3-Clause
+midori	Vibecons monogram Mid	BSD-3-Clause
+mini.xterm	alias xterm	BSD-3-Clause
+mint	Vibecons monogram LM	BSD-3-Clause
+mixxx	monogram mixxx	BSD-3-Clause
+model	alias org.gnome.Boxes	BSD-3-Clause
+modem	render	BSD-3-Clause
+modem-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mpv	Vibecons monogram Mp	BSD-3-Clause
+mullvad-browser	Vibecons monogram Mlv	BSD-3-Clause
+mullvadbrowser	Vibecons monogram Mlv	BSD-3-Clause
+multimedia-player	render	BSD-3-Clause
+multimedia-player-apple-ipod-touch-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+multimedia-player-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+multimedia-volume-control	render	BSD-3-Clause
+multimedia-volume-control-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+mumble	Vibecons monogram Mu	BSD-3-Clause
+mx	Vibecons monogram Mx	BSD-3-Clause
+mxlinux	Vibecons monogram Mx	BSD-3-Clause
+mysql	Vibecons monogram My	BSD-3-Clause
+nano	Vibecons monogram Na	BSD-3-Clause
+nautilus	alias org.gnome.Nautilus	BSD-3-Clause
+neovide	Vibecons monogram Nv	BSD-3-Clause
+neovim	Vibecons monogram Nv	BSD-3-Clause
+net-bsd	Vibecons monogram NB	BSD-3-Clause
+net.kovidgoyal.kitty	Vibecons monogram Ki	BSD-3-Clause
+net.lutris.Lutris	Vibecons monogram Lut	BSD-3-Clause
+net.mullvad.MullvadBrowser	Vibecons monogram Mlv	BSD-3-Clause
+net.pcsx2.PCSX2	Vibecons monogram Pc	BSD-3-Clause
+net.tenshu.Terminator	alias terminator	BSD-3-Clause
+net.waterfox.Waterfox	Vibecons monogram Wf	BSD-3-Clause
+net.waterfox.waterfox	Vibecons monogram Wf	BSD-3-Clause
+netbeans	Vibecons monogram Ne	BSD-3-Clause
+netbsd	Vibecons monogram NB	BSD-3-Clause
+netscape	Vibecons monogram Net	BSD-3-Clause
+network-cellular-2g-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-3g-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-4g-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-5g-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-acquiring-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-acquiring-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-acquiring-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-connected	composite computer phone	BSD-3-Clause
+network-cellular-connected-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-disabled-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-disabled-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-edge-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-gprs-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-hardware-disabled-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-hardware-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-hardware-disabled-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-hspa-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-no-route-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-no-route-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-no-route-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-offline-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-offline-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-offline-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-excellent-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-excellent-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-excellent-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-good-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-good-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-good-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-none-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-none-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-none-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-ok-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-ok-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-ok-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-weak-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-weak-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-signal-weak-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+network-cellular-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-error	composite computer dialog-error	BSD-3-Clause
+network-error-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-idle	composite computer org.gnome.clocks	BSD-3-Clause
+network-idle-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-no-route-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-offline	composite computer window-close	BSD-3-Clause
+network-offline-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-receive	composite computer go-down	BSD-3-Clause
+network-receive-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-receive-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+network-server	render	BSD-3-Clause
+network-server-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-transmit	composite computer go-up	BSD-3-Clause
+network-transmit-receive	composite computer view-refresh	BSD-3-Clause
+network-transmit-receive-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-transmit-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-transmit-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+network-vpn	composite computer changes-prevent	BSD-3-Clause
+network-vpn-acquiring-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-vpn-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-vpn-disconnected-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-vpn-no-route-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-vpn-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wired	render	BSD-3-Clause
+network-wired-acquiring-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wired-disconnected	composite network-wired window-close	BSD-3-Clause
+network-wired-disconnected-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wired-no-route-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wired-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless	render	BSD-3-Clause
+network-wireless-acquiring-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-connected-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-encrypted	composite network-wireless changes-prevent	BSD-3-Clause
+network-wireless-encrypted-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-hardware-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-hotspot-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-no-route-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-offline-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-signal-excellent-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-signal-good-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-signal-none-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-signal-ok-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-signal-weak-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-wireless-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+network-workgroup	render	BSD-3-Clause
+network-workgroup-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+nextcloud	Vibecons monogram Nex	BSD-3-Clause
+night-light-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+night-light-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+nim	Vibecons monogram Ni	BSD-3-Clause
+nintendo	monogram nintendo	BSD-3-Clause
+nixos	Vibecons monogram Nix	BSD-3-Clause
+no-entry	render	BSD-3-Clause
+nobara	Vibecons monogram No	BSD-3-Clause
+nobaralinux	Vibecons monogram No	BSD-3-Clause
+nodedotjs	Vibecons monogram Node	BSD-3-Clause
+non-starred	finish starred	BSD-3-Clause
+non-starred-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+notepad++	Vibecons monogram Not	BSD-3-Clause
+notepad-next	Vibecons monogram NN	BSD-3-Clause
+notepad-plus-plus	Vibecons monogram Not	BSD-3-Clause
+notepadnext	Vibecons monogram NN	BSD-3-Clause
+notepadplusplus	Vibecons monogram Not	BSD-3-Clause
+notepadqq	illustrated	BSD-3-Clause
+notifications-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+numpy	Vibecons monogram Nu	BSD-3-Clause
+nvim	Vibecons monogram Nv	BSD-3-Clause
+nvim-qt	Vibecons monogram Nv	BSD-3-Clause
+object-flip-horizontal	relief GNOME	CC-BY-SA-3.0-US
+object-flip-horizontal-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+object-flip-vertical	relief GNOME	CC-BY-SA-3.0-US
+object-flip-vertical-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+object-rotate-left	composite image-x-generic edit-undo	BSD-3-Clause
+object-rotate-left-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+object-rotate-right	composite image-x-generic edit-redo	BSD-3-Clause
+object-rotate-right-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+object-select-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+objectivec	Vibecons monogram Ob	BSD-3-Clause
+obs	Vibecons monogram OBS	BSD-3-Clause
+obs-studio	Vibecons monogram OBS	BSD-3-Clause
+obs-studio-64	Vibecons monogram OBS	BSD-3-Clause
+obs-studio-symbolic-color	Vibecons monogram OBS	BSD-3-Clause
+obsidian	Vibecons monogram Obs	BSD-3-Clause
+obsstudio	Vibecons monogram OBS	BSD-3-Clause
+ocaml	Vibecons monogram Oc	BSD-3-Clause
+octave	Vibecons monogram Oct	BSD-3-Clause
+ol	Vibecons monogram Or	BSD-3-Clause
+one.ablaze.floorp	Vibecons monogram Flo	BSD-3-Clause
+onlyoffice	Vibecons monogram On	BSD-3-Clause
+onlyoffice-desktopeditors	Vibecons monogram On	BSD-3-Clause
+open-bsd	Vibecons monogram OB	BSD-3-Clause
+open-menu-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+openbsd	Vibecons monogram OB	BSD-3-Clause
+openemu	monogram openemu	BSD-3-Clause
+opengl	Vibecons monogram Ope	BSD-3-Clause
+openscad	Vibecons monogram Opd	BSD-3-Clause
+openshot	Vibecons monogram Opt	BSD-3-Clause
+openshot-qt	Vibecons monogram Opt	BSD-3-Clause
+opensolaris	monogram opensolaris	BSD-3-Clause
+opensuse	Vibecons monogram SUS	BSD-3-Clause
+opensuse-leap	Vibecons monogram Opp	BSD-3-Clause
+opensuse-linux	Vibecons monogram SUS	BSD-3-Clause
+opensuse-logo	Vibecons monogram SUS	BSD-3-Clause
+opensuse-tumbleweed	Vibecons monogram Open	BSD-3-Clause
+opensuseleap	Vibecons monogram Opp	BSD-3-Clause
+opensusetumbleweed	Vibecons monogram Open	BSD-3-Clause
+openvpn	Vibecons monogram Opn	BSD-3-Clause
+opera	Vibecons monogram Op	BSD-3-Clause
+oracle-linux	Vibecons monogram Or	BSD-3-Clause
+oraclelinux	Vibecons monogram Or	BSD-3-Clause
+org.DolphinEmu.dolphin-emu	Vibecons monogram Do	BSD-3-Clause
+org.alacritty.Alacritty	Vibecons monogram Al	BSD-3-Clause
+org.apache.netbeans	Vibecons monogram Ne	BSD-3-Clause
+org.atheme.audacious	alias audacious	BSD-3-Clause
+org.audacityteam.Audacity	Vibecons monogram Au	BSD-3-Clause
+org.blender.Blender	Vibecons monogram Bl	BSD-3-Clause
+org.blender.BlenderSteam	Vibecons monogram Bl	BSD-3-Clause
+org.chromium.Chromium	Vibecons monogram Cr	BSD-3-Clause
+org.chromium.chromium	Vibecons monogram Cr	BSD-3-Clause
+org.codeblocks.codeblocks	Vibecons monogram Cod	BSD-3-Clause
+org.darktable.Darktable	Vibecons monogram Da	BSD-3-Clause
+org.deluge_torrent.deluge	Vibecons monogram Dee	BSD-3-Clause
+org.duckstation.DuckStation	Vibecons monogram Duc	BSD-3-Clause
+org.eclipse.Eclipse	Vibecons monogram Ec	BSD-3-Clause
+org.eclipse.Java	Vibecons monogram Ec	BSD-3-Clause
+org.filezillaproject.Filezilla	Vibecons monogram Fi	BSD-3-Clause
+org.freecad.FreeCAD	Vibecons monogram Fr	BSD-3-Clause
+org.geany.Geany	alias geany	BSD-3-Clause
+org.gimp.GIMP	Vibecons monogram Gi	BSD-3-Clause
+org.gnome.Aisleriot	render	BSD-3-Clause
+org.gnome.Boxes	render	BSD-3-Clause
+org.gnome.Builder	render	BSD-3-Clause
+org.gnome.Calculator	alias accessories-calculator	BSD-3-Clause
+org.gnome.Calendar	alias x-office-calendar	BSD-3-Clause
+org.gnome.Camera	alias org.gnome.Snapshot	BSD-3-Clause
+org.gnome.Characters	composite text-x-generic font-x-generic	BSD-3-Clause
+org.gnome.Cheese	alias camera-photo	BSD-3-Clause
+org.gnome.Chess	render	BSD-3-Clause
+org.gnome.Clocks	alias org.gnome.clocks	BSD-3-Clause
+org.gnome.Connections	render	BSD-3-Clause
+org.gnome.Console	Vibecons monogram >_	BSD-3-Clause
+org.gnome.Contacts	alias x-office-address-book	BSD-3-Clause
+org.gnome.DiskUsageAnalyzer	alias org.gnome.baobab	BSD-3-Clause
+org.gnome.DiskUtility	alias drive-harddisk	BSD-3-Clause
+org.gnome.Epiphany	alias epiphany	BSD-3-Clause
+org.gnome.Epiphany.Devel	alias epiphany	BSD-3-Clause
+org.gnome.Evince	Vibecons monogram PDF	BSD-3-Clause
+org.gnome.Evolution	alias mail-unread	BSD-3-Clause
+org.gnome.Extensions	render	BSD-3-Clause
+org.gnome.FileRoller	alias application-zip	BSD-3-Clause
+org.gnome.FileRoller3	alias application-zip	BSD-3-Clause
+org.gnome.Geary	render	BSD-3-Clause
+org.gnome.Help	alias help-contents	BSD-3-Clause
+org.gnome.Logs	render	BSD-3-Clause
+org.gnome.Loupe	alias image-x-generic	BSD-3-Clause
+org.gnome.Mahjongg	render	BSD-3-Clause
+org.gnome.Maps	render	BSD-3-Clause
+org.gnome.Mines	render	BSD-3-Clause
+org.gnome.Music	render	BSD-3-Clause
+org.gnome.Nautilus	render	BSD-3-Clause
+org.gnome.Papers	Vibecons monogram PDF	BSD-3-Clause
+org.gnome.Photos	alias image-x-generic	BSD-3-Clause
+org.gnome.Podcasts	render	BSD-3-Clause
+org.gnome.Ptyxis	alias ptyxis	BSD-3-Clause
+org.gnome.RemoteDesktop	composite computer web-browser	BSD-3-Clause
+org.gnome.Rhythmbox3	alias audio-x-generic	BSD-3-Clause
+org.gnome.Screenshot	composite computer camera-photo	BSD-3-Clause
+org.gnome.SearchTool	alias edit-find	BSD-3-Clause
+org.gnome.Settings	alias preferences-system	BSD-3-Clause
+org.gnome.Shell.Extensions	alias org.gnome.Extensions	BSD-3-Clause
+org.gnome.Shotwell	alias camera-photo	BSD-3-Clause
+org.gnome.Showtime	alias video-x-generic	BSD-3-Clause
+org.gnome.SimpleScan	alias scanner	BSD-3-Clause
+org.gnome.Snapshot	alias camera-photo	BSD-3-Clause
+org.gnome.Software	Vibecons monogram Apps	BSD-3-Clause
+org.gnome.SoundRecorder	alias microphone	BSD-3-Clause
+org.gnome.Sudoku	render	BSD-3-Clause
+org.gnome.SystemMonitor	render	BSD-3-Clause
+org.gnome.Terminal	alias gnome-terminal	BSD-3-Clause
+org.gnome.TextEditor	render	BSD-3-Clause
+org.gnome.Totem	alias video-x-generic	BSD-3-Clause
+org.gnome.Tour	render	BSD-3-Clause
+org.gnome.Weather	render	BSD-3-Clause
+org.gnome.Yelp	alias system-help	BSD-3-Clause
+org.gnome.baobab	render	BSD-3-Clause
+org.gnome.clocks	render	BSD-3-Clause
+org.gnome.design.Palette	alias applications-graphics	BSD-3-Clause
+org.gnome.eog	alias image-x-generic	BSD-3-Clause
+org.gnome.font-viewer	alias font-x-generic	BSD-3-Clause
+org.gnome.gedit	alias accessories-text-editor	BSD-3-Clause
+org.gnome.gitg	Vibecons monogram Git	BSD-3-Clause
+org.gnome.seahorse.Application	alias key	BSD-3-Clause
+org.gnome.tweaks	render	BSD-3-Clause
+org.gnu.emacs	Vibecons monogram Em	BSD-3-Clause
+org.godotengine.Godot	Vibecons monogram God	BSD-3-Clause
+org.guake.Guake	alias guake	BSD-3-Clause
+org.htop.htop	alias htop	BSD-3-Clause
+org.inkscape.Inkscape	Vibecons monogram In	BSD-3-Clause
+org.jellyfin.JellyfinMediaPlayer	Vibecons monogram Je	BSD-3-Clause
+org.kde.falkon	Vibecons monogram Fa	BSD-3-Clause
+org.kde.kate	Vibecons monogram Kat	BSD-3-Clause
+org.kde.kdenlive	Vibecons monogram Kde	BSD-3-Clause
+org.kde.kdevelop	Vibecons monogram Kdp	BSD-3-Clause
+org.kde.konsole	Vibecons monogram Kon	BSD-3-Clause
+org.kde.krita	Vibecons monogram Kr	BSD-3-Clause
+org.kde.yakuake	alias yakuake	BSD-3-Clause
+org.keepassxc.KeePassXC	Vibecons monogram KP	BSD-3-Clause
+org.ladybird.Ladybird	Vibecons monogram La	BSD-3-Clause
+org.libreoffice.LibreOffice	alias libreoffice-startcenter	BSD-3-Clause
+org.libreoffice.LibreOffice.base	alias libreoffice-base	BSD-3-Clause
+org.libreoffice.LibreOffice.calc	alias x-office-spreadsheet	BSD-3-Clause
+org.libreoffice.LibreOffice.draw	alias x-office-drawing	BSD-3-Clause
+org.libreoffice.LibreOffice.impress	alias x-office-presentation	BSD-3-Clause
+org.libreoffice.LibreOffice.math	alias libreoffice-math	BSD-3-Clause
+org.libreoffice.LibreOffice.startcenter	alias libreoffice-startcenter	BSD-3-Clause
+org.libreoffice.LibreOffice.writer	alias x-office-document	BSD-3-Clause
+org.libretro.RetroArch	Vibecons monogram Ret	BSD-3-Clause
+org.lxde.LXTerminal	alias lxterminal	BSD-3-Clause
+org.lxqt.qterminal	alias qterminal	BSD-3-Clause
+org.mamedev.MAME	Vibecons monogram Ma	BSD-3-Clause
+org.midori_browser.Midori	Vibecons monogram Mid	BSD-3-Clause
+org.mozilla.FirefoxNightly	Vibecons monogram FxN	BSD-3-Clause
+org.mozilla.SeaMonkey	Vibecons monogram Se	BSD-3-Clause
+org.mozilla.Thunderbird	Vibecons monogram Tb	BSD-3-Clause
+org.mozilla.firefox	Vibecons monogram Fx	BSD-3-Clause
+org.mozilla.thunderbird	Vibecons monogram Tb	BSD-3-Clause
+org.onlyoffice.desktopeditors	Vibecons monogram On	BSD-3-Clause
+org.openscad.OpenSCAD	Vibecons monogram Opd	BSD-3-Clause
+org.openshot.OpenShot	Vibecons monogram Opt	BSD-3-Clause
+org.palemoon.PaleMoon	alias palemoon	BSD-3-Clause
+org.ppsspp.PPSSPP	Vibecons monogram Pp	BSD-3-Clause
+org.qbittorrent.qBittorrent	Vibecons monogram QB	BSD-3-Clause
+org.qtproject.qtcreator	Vibecons monogram Qtc	BSD-3-Clause
+org.qutebrowser.qutebrowser	Vibecons monogram Qu	BSD-3-Clause
+org.raspberrypi.rpi-imager	Vibecons monogram Rar	BSD-3-Clause
+org.rstudio.RStudio	Vibecons monogram Rst	BSD-3-Clause
+org.shotcut.Shotcut	Vibecons monogram Sho	BSD-3-Clause
+org.shotcut.shotcut	Vibecons monogram Sho	BSD-3-Clause
+org.signal.Signal	Vibecons monogram Si	BSD-3-Clause
+org.spyder_ide.spyder	Vibecons monogram Spy	BSD-3-Clause
+org.tabby.Tabby	alias tabby	BSD-3-Clause
+org.telegram.desktop	Vibecons monogram Tg	BSD-3-Clause
+org.torproject.torbrowser-launcher	Vibecons monogram Tor	BSD-3-Clause
+org.videolan.VLC	Vibecons monogram VL	BSD-3-Clause
+org.vim.Vim	Vibecons monogram Vim	BSD-3-Clause
+org.waterfoxproject.waterfox	Vibecons monogram Wf	BSD-3-Clause
+org.wezfurlong.wezterm	Vibecons monogram Wez	BSD-3-Clause
+org.xfce.Terminal	Vibecons monogram Xfc	BSD-3-Clause
+org.zotero.Zotero	Vibecons monogram Zot	BSD-3-Clause
+orientation-landscape-inverse-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+orientation-landscape-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+orientation-portrait-left-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+orientation-portrait-left-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+orientation-portrait-right-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+orientation-portrait-right-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+orion	Vibecons monogram Ori	BSD-3-Clause
+os-almalinux	Vibecons monogram Alm	BSD-3-Clause
+os-alpine	Vibecons monogram Alp	BSD-3-Clause
+os-alpinelinux	Vibecons monogram Alp	BSD-3-Clause
+os-android	Vibecons monogram An	BSD-3-Clause
+os-antix	Vibecons monogram Ant	BSD-3-Clause
+os-arch	Vibecons monogram Arch	BSD-3-Clause
+os-arch-linux	Vibecons monogram Arch	BSD-3-Clause
+os-archlinux	Vibecons monogram Arch	BSD-3-Clause
+os-arcolinux	alias arcolinux	BSD-3-Clause
+os-artix	Vibecons monogram Art	BSD-3-Clause
+os-artixlinux	Vibecons monogram Art	BSD-3-Clause
+os-asahilinux	Vibecons monogram As	BSD-3-Clause
+os-bazzite	Vibecons monogram Ba	BSD-3-Clause
+os-beastie	Vibecons monogram FB	BSD-3-Clause
+os-bsd	Vibecons monogram Bs	BSD-3-Clause
+os-cachyos	Vibecons monogram Ca	BSD-3-Clause
+os-centos	Vibecons monogram Ce	BSD-3-Clause
+os-chromeos	Vibecons monogram OS	BSD-3-Clause
+os-cinnamon	Vibecons monogram Ci	BSD-3-Clause
+os-clearlinux	alias clearlinux	BSD-3-Clause
+os-debian	Vibecons monogram Deb	BSD-3-Clause
+os-debian-logo	Vibecons monogram Deb	BSD-3-Clause
+os-deepin	Vibecons monogram De	BSD-3-Clause
+os-devuan	Vibecons monogram Dev	BSD-3-Clause
+os-distributor-logo-archlinux	Vibecons monogram Arch	BSD-3-Clause
+os-dragonfly	Vibecons monogram Dr	BSD-3-Clause
+os-dragonfly-bsd	Vibecons monogram Dr	BSD-3-Clause
+os-dragonflybsd	Vibecons monogram Dr	BSD-3-Clause
+os-elementary	Vibecons monogram eOS	BSD-3-Clause
+os-elementary-os	Vibecons monogram eOS	BSD-3-Clause
+os-elementaryos	Vibecons monogram eOS	BSD-3-Clause
+os-endeavour	Vibecons monogram En	BSD-3-Clause
+os-endeavouros	Vibecons monogram En	BSD-3-Clause
+os-fedora	Vibecons monogram Fe	BSD-3-Clause
+os-fedora-kinoite	Vibecons monogram Fe	BSD-3-Clause
+os-fedora-logo	Vibecons monogram Fe	BSD-3-Clause
+os-fedora-silverblue	Vibecons monogram Fe	BSD-3-Clause
+os-fedora-workstation	Vibecons monogram Fe	BSD-3-Clause
+os-free-bsd	Vibecons monogram FB	BSD-3-Clause
+os-freebsd	Vibecons monogram FB	BSD-3-Clause
+os-freedos	alias freedos	BSD-3-Clause
+os-garuda	Vibecons monogram Ga	BSD-3-Clause
+os-garudalinux	Vibecons monogram Ga	BSD-3-Clause
+os-gentoo	Vibecons monogram Ge	BSD-3-Clause
+os-ghostbsd	Vibecons monogram Gh	BSD-3-Clause
+os-gnome	Vibecons monogram GN	BSD-3-Clause
+os-gnome-logo	Vibecons monogram GN	BSD-3-Clause
+os-gnu-linux	Vibecons monogram Tux	BSD-3-Clause
+os-guix	Vibecons monogram Gu	BSD-3-Clause
+os-haiku	Vibecons monogram Ha	BSD-3-Clause
+os-hyprland	Vibecons monogram Hyp	BSD-3-Clause
+os-i3	Vibecons monogram I3	BSD-3-Clause
+os-kali	Vibecons monogram Ka	BSD-3-Clause
+os-kali-linux	Vibecons monogram Ka	BSD-3-Clause
+os-kalilinux	Vibecons monogram Ka	BSD-3-Clause
+os-kde	Vibecons monogram Kd	BSD-3-Clause
+os-kde-plasma	Vibecons monogram Kd	BSD-3-Clause
+os-kubuntu	Vibecons monogram Kub	BSD-3-Clause
+os-linux	Vibecons monogram Tux	BSD-3-Clause
+os-linux-mint	Vibecons monogram LM	BSD-3-Clause
+os-linuxfromscratch	alias linuxfromscratch	BSD-3-Clause
+os-linuxlite	Vibecons monogram LL	BSD-3-Clause
+os-linuxmint	Vibecons monogram LM	BSD-3-Clause
+os-lubuntu	Vibecons monogram Lub	BSD-3-Clause
+os-lxqt	Vibecons monogram Lx	BSD-3-Clause
+os-manjaro	Vibecons monogram Man	BSD-3-Clause
+os-mate	Vibecons monogram Mat	BSD-3-Clause
+os-midnightbsd	Vibecons monogram Mi	BSD-3-Clause
+os-mint	Vibecons monogram LM	BSD-3-Clause
+os-mx	Vibecons monogram Mx	BSD-3-Clause
+os-mxlinux	Vibecons monogram Mx	BSD-3-Clause
+os-net-bsd	Vibecons monogram NB	BSD-3-Clause
+os-netbsd	Vibecons monogram NB	BSD-3-Clause
+os-nixos	Vibecons monogram Nix	BSD-3-Clause
+os-nobara	Vibecons monogram No	BSD-3-Clause
+os-nobaralinux	Vibecons monogram No	BSD-3-Clause
+os-ol	Vibecons monogram Or	BSD-3-Clause
+os-open-bsd	Vibecons monogram OB	BSD-3-Clause
+os-openbsd	Vibecons monogram OB	BSD-3-Clause
+os-opensolaris	alias opensolaris	BSD-3-Clause
+os-opensuse	Vibecons monogram SUS	BSD-3-Clause
+os-opensuse-leap	Vibecons monogram Opp	BSD-3-Clause
+os-opensuse-linux	Vibecons monogram SUS	BSD-3-Clause
+os-opensuse-logo	Vibecons monogram SUS	BSD-3-Clause
+os-opensuse-tumbleweed	Vibecons monogram Open	BSD-3-Clause
+os-opensuseleap	Vibecons monogram Opp	BSD-3-Clause
+os-opensusetumbleweed	Vibecons monogram Open	BSD-3-Clause
+os-oracle-linux	Vibecons monogram Or	BSD-3-Clause
+os-oraclelinux	Vibecons monogram Or	BSD-3-Clause
+os-parrot	Vibecons monogram Pa	BSD-3-Clause
+os-parrotsecurity	Vibecons monogram Pa	BSD-3-Clause
+os-plasma	Vibecons monogram Kd	BSD-3-Clause
+os-pop	Vibecons monogram Pop	BSD-3-Clause
+os-pop-os	Vibecons monogram Pop	BSD-3-Clause
+os-popos	Vibecons monogram Pop	BSD-3-Clause
+os-postmarketos	Vibecons monogram Post	BSD-3-Clause
+os-puffy	Vibecons monogram OB	BSD-3-Clause
+os-raspberry-pi-os	Vibecons monogram Ras	BSD-3-Clause
+os-raspberrypi	Vibecons monogram Ras	BSD-3-Clause
+os-raspbian	Vibecons monogram Ras	BSD-3-Clause
+os-red-hat	Vibecons monogram Red	BSD-3-Clause
+os-redhat	Vibecons monogram Red	BSD-3-Clause
+os-redhat-tux	Vibecons monogram Rex	BSD-3-Clause
+os-redhatenterpriselinux	Vibecons monogram Red	BSD-3-Clause
+os-rhel	Vibecons monogram Red	BSD-3-Clause
+os-rocky	Vibecons monogram Ro	BSD-3-Clause
+os-rockylinux	Vibecons monogram Ro	BSD-3-Clause
+os-slackware	Vibecons monogram Sla	BSD-3-Clause
+os-solus	Vibecons monogram Sol	BSD-3-Clause
+os-steam-os	Vibecons monogram Sts	BSD-3-Clause
+os-steamos	Vibecons monogram Sts	BSD-3-Clause
+os-suse	Vibecons monogram Su	BSD-3-Clause
+os-sway	Vibecons monogram Sw	BSD-3-Clause
+os-tails	Vibecons monogram Ta	BSD-3-Clause
+os-truenas	Vibecons monogram Tr	BSD-3-Clause
+os-tux	Vibecons monogram Tux	BSD-3-Clause
+os-ubuntu	Vibecons monogram Ub	BSD-3-Clause
+os-ubuntu-logo	Vibecons monogram Ub	BSD-3-Clause
+os-ubuntu-mate	Vibecons monogram Ubu	BSD-3-Clause
+os-ubuntu-studio	Vibecons monogram Ubo	BSD-3-Clause
+os-ubuntumate	Vibecons monogram Ubu	BSD-3-Clause
+os-ubuntustudio	Vibecons monogram Ubo	BSD-3-Clause
+os-void	Vibecons monogram Vo	BSD-3-Clause
+os-voidlinux	Vibecons monogram Vo	BSD-3-Clause
+os-wayland	Vibecons monogram Way	BSD-3-Clause
+os-xfce	Vibecons monogram Xf	BSD-3-Clause
+os-xfce4	Vibecons monogram Xf	BSD-3-Clause
+os-xorg	alias xorg	BSD-3-Clause
+os-xubuntu	Vibecons monogram Xu	BSD-3-Clause
+os-zorin	Vibecons monogram Zor	BSD-3-Clause
+os-zorin-os	Vibecons monogram Zor	BSD-3-Clause
+os-zorinos	Vibecons monogram Zor	BSD-3-Clause
+package-x-generic	render	BSD-3-Clause
+package-x-generic-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+pale-moon	alias palemoon	BSD-3-Clause
+palemoon	illustrated	BSD-3-Clause
+pan-down-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+pan-end-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+pan-end-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+pan-start-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+pan-start-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+pan-up-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+papers	Vibecons monogram PDF	BSD-3-Clause
+parrot	Vibecons monogram Pa	BSD-3-Clause
+parrotsecurity	Vibecons monogram Pa	BSD-3-Clause
+pascal	Vibecons monogram Pas	BSD-3-Clause
+pcsx2	Vibecons monogram Pc	BSD-3-Clause
+pcsx2-qt	Vibecons monogram Pc	BSD-3-Clause
+pda	alias phone	BSD-3-Clause
+pda-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+pen	render	BSD-3-Clause
+perl	Vibecons monogram Pe	BSD-3-Clause
+phone	render	BSD-3-Clause
+phone-apple-iphone-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+phone-old-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+phone-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+php	Vibecons monogram PHP	BSD-3-Clause
+phpstorm	Vibecons monogram Ph	BSD-3-Clause
+plasma	Vibecons monogram Kd	BSD-3-Clause
+platformio	Vibecons monogram Pl	BSD-3-Clause
+playstation	Vibecons monogram Pla	BSD-3-Clause
+plex	Vibecons monogram Ple	BSD-3-Clause
+podman	Vibecons monogram Po	BSD-3-Clause
+pop	Vibecons monogram Pop	BSD-3-Clause
+pop-os	Vibecons monogram Pop	BSD-3-Clause
+popos	Vibecons monogram Pop	BSD-3-Clause
+postgresql	Vibecons monogram Pos	BSD-3-Clause
+postman	Vibecons monogram Pon	BSD-3-Clause
+postmarketos	Vibecons monogram Post	BSD-3-Clause
+power-profile-balanced-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+power-profile-performance-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+power-profile-power-saver-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+powershell	Vibecons monogram Pow	BSD-3-Clause
+powershell-preview	Vibecons monogram Pow	BSD-3-Clause
+ppsspp	Vibecons monogram Pp	BSD-3-Clause
+preferences-color-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-desktop	alias computer	BSD-3-Clause
+preferences-desktop-accessibility	composite computer avatar-default	BSD-3-Clause
+preferences-desktop-accessibility-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-desktop-appearance-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-desktop-apps-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-desktop-display	alias computer	BSD-3-Clause
+preferences-desktop-display-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-desktop-font	alias font-x-generic	BSD-3-Clause
+preferences-desktop-font-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-desktop-keyboard	alias input-keyboard	BSD-3-Clause
+preferences-desktop-keyboard-shortcuts	composite computer input-keyboard	BSD-3-Clause
+preferences-desktop-keyboard-shortcuts-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-desktop-keyboard-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-desktop-locale	alias web-browser	BSD-3-Clause
+preferences-desktop-locale-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-desktop-multitasking-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-desktop-peripherals	composite computer input-mouse	BSD-3-Clause
+preferences-desktop-personal	composite computer avatar-default	BSD-3-Clause
+preferences-desktop-remote-desktop	composite computer web-browser	BSD-3-Clause
+preferences-desktop-remote-desktop-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-desktop-screensaver	composite computer org.gnome.clocks	BSD-3-Clause
+preferences-desktop-screensaver-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-desktop-theme	render	BSD-3-Clause
+preferences-desktop-wallpaper	composite computer image-x-generic	BSD-3-Clause
+preferences-desktop-wallpaper-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-other	alias preferences-system	BSD-3-Clause
+preferences-other-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-system	render	BSD-3-Clause
+preferences-system-details-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-system-devices-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-system-network	composite preferences-system web-browser	BSD-3-Clause
+preferences-system-network-proxy-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-system-network-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-system-notifications	render	BSD-3-Clause
+preferences-system-notifications-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-system-parental-controls-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-system-privacy	composite preferences-system changes-prevent	BSD-3-Clause
+preferences-system-privacy-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-system-search	alias edit-find	BSD-3-Clause
+preferences-system-search-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-system-sharing	composite preferences-system system-users	BSD-3-Clause
+preferences-system-sharing-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-system-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-system-time-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+preferences-system-windows	alias window-new	BSD-3-Clause
+printer	render	BSD-3-Clause
+printer-error	composite printer dialog-error	BSD-3-Clause
+printer-error-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+printer-network	composite printer network-wireless	BSD-3-Clause
+printer-network-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+printer-printing	composite printer text-x-generic	BSD-3-Clause
+printer-printing-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+printer-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+printer-warning-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+process-stop	alias window-close	BSD-3-Clause
+process-stop-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+processing	Vibecons monogram Pr	BSD-3-Clause
+proton	Vibecons monogram Pro	BSD-3-Clause
+protondb	Vibecons monogram Prb	BSD-3-Clause
+protonmail	Vibecons monogram Prl	BSD-3-Clause
+protonvpn	Vibecons monogram Prn	BSD-3-Clause
+ptyxis	illustrated	BSD-3-Clause
+puffy	Vibecons monogram OB	BSD-3-Clause
+putty	Vibecons monogram Pu	BSD-3-Clause
+pwsh	Vibecons monogram Pow	BSD-3-Clause
+pycharm	Vibecons monogram PC	BSD-3-Clause
+pycharm-community	Vibecons monogram PC	BSD-3-Clause
+pycharm-professional	Vibecons monogram PC	BSD-3-Clause
+python	Vibecons monogram Py	BSD-3-Clause
+python3	Vibecons monogram Py	BSD-3-Clause
+pytorch	Vibecons monogram Pyt	BSD-3-Clause
+qBittorrent	Vibecons monogram QB	BSD-3-Clause
+qbittorrent	Vibecons monogram QB	BSD-3-Clause
+qbittorrent-enhanced	Vibecons monogram QB	BSD-3-Clause
+qbittorrent-tray	Vibecons monogram QB	BSD-3-Clause
+qemu	Vibecons monogram Qe	BSD-3-Clause
+qt	Vibecons monogram Qt	BSD-3-Clause
+qtcreator	Vibecons monogram Qtc	BSD-3-Clause
+qterminal	illustrated	BSD-3-Clause
+qute	Vibecons monogram Qu	BSD-3-Clause
+qutebrowser	Vibecons monogram Qu	BSD-3-Clause
+r	Vibecons monogram R	BSD-3-Clause
+racket	Vibecons monogram Ra	BSD-3-Clause
+radio-checked-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+radio-mixed-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+radio-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+raspberry-pi-os	Vibecons monogram Ras	BSD-3-Clause
+raspberrypi	Vibecons monogram Ras	BSD-3-Clause
+raspberrypiimager	Vibecons monogram Rar	BSD-3-Clause
+raspbian	Vibecons monogram Ras	BSD-3-Clause
+rawtherapee	Vibecons monogram Raw	BSD-3-Clause
+react	Vibecons monogram Re	BSD-3-Clause
+red-hat	Vibecons monogram Red	BSD-3-Clause
+redhat	Vibecons monogram Red	BSD-3-Clause
+redhat-tux	Vibecons monogram Rex	BSD-3-Clause
+redhatenterpriselinux	Vibecons monogram Red	BSD-3-Clause
+replit	Vibecons monogram Rep	BSD-3-Clause
+retroarch	Vibecons monogram Ret	BSD-3-Clause
+rhel	Vibecons monogram Red	BSD-3-Clause
+rhythmbox	alias audio-x-generic	BSD-3-Clause
+rider	Vibecons monogram Ri	BSD-3-Clause
+rocky	Vibecons monogram Ro	BSD-3-Clause
+rockylinux	Vibecons monogram Ro	BSD-3-Clause
+rotation-allowed-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+rotation-locked-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+rpi-imager	Vibecons monogram Rar	BSD-3-Clause
+rstudio	Vibecons monogram Rst	BSD-3-Clause
+ruby	Vibecons monogram Rb	BSD-3-Clause
+rubymine	Vibecons monogram Ru	BSD-3-Clause
+rust	Vibecons monogram Rs	BSD-3-Clause
+rustdesk	Vibecons monogram Rus	BSD-3-Clause
+rustrover	monogram rustrover	BSD-3-Clause
+rxvt	alias urxvt	BSD-3-Clause
+rxvt-unicode	alias urxvt	BSD-3-Clause
+safari	Vibecons monogram Sa	BSD-3-Clause
+sakura	illustrated	BSD-3-Clause
+samsunginternet	monogram samsunginternet	BSD-3-Clause
+sass	Vibecons monogram Sas	BSD-3-Clause
+scala	Vibecons monogram Sc	BSD-3-Clause
+scanner	render	BSD-3-Clause
+scanner-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+scheme	Vibecons monogram Sch	BSD-3-Clause
+scratch	Vibecons monogram Scr	BSD-3-Clause
+screen-shared-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+seahorse	alias key	BSD-3-Clause
+seamonkey	Vibecons monogram Se	BSD-3-Clause
+security-high	render	BSD-3-Clause
+security-high-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+security-low	composite security-high window-close	BSD-3-Clause
+security-low-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+security-medium	composite security-high dialog-warning	BSD-3-Clause
+security-medium-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+security-medium-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+security-medium-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+selection-end-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+selection-end-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+selection-mode-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+selection-start-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+selection-start-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+semi-starred	finish starred	BSD-3-Clause
+semi-starred-rtl	finish starred	BSD-3-Clause
+semi-starred-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+semi-starred-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+semi-starred-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+send-to-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+shell	Vibecons monogram Sh	BSD-3-Clause
+shotcut	Vibecons monogram Sho	BSD-3-Clause
+shotcut-logo	Vibecons monogram Sho	BSD-3-Clause
+shotwell	alias camera-photo	BSD-3-Clause
+showtime	alias org.gnome.Showtime	BSD-3-Clause
+sidebar-show-right-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+sidebar-show-right-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+sidebar-show-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+sidebar-show-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+signal	Vibecons monogram Si	BSD-3-Clause
+signal-desktop	Vibecons monogram Si	BSD-3-Clause
+simple-scan	alias scanner	BSD-3-Clause
+slack	Vibecons monogram Sl	BSD-3-Clause
+slackware	Vibecons monogram Sla	BSD-3-Clause
+snapcraft	Vibecons monogram Sn	BSD-3-Clause
+snes9x	illustrated	BSD-3-Clause
+snes9x-gtk	alias snes9x	BSD-3-Clause
+software-update-available	composite package-x-generic view-refresh	BSD-3-Clause
+software-update-available-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+software-update-urgent	composite package-x-generic dialog-error	BSD-3-Clause
+software-update-urgent-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+sol	alias org.gnome.Aisleriot	BSD-3-Clause
+solidity	Vibecons monogram So	BSD-3-Clause
+solus	Vibecons monogram Sol	BSD-3-Clause
+soundcloud	Vibecons monogram Sou	BSD-3-Clause
+sourcetree	Vibecons monogram Soe	BSD-3-Clause
+spotify	Vibecons monogram Sp	BSD-3-Clause
+spyder	Vibecons monogram Spy	BSD-3-Clause
+spyderide	Vibecons monogram Spy	BSD-3-Clause
+sql	illustrated	BSD-3-Clause
+sqlite	Vibecons monogram Sq	BSD-3-Clause
+st	illustrated	BSD-3-Clause
+star-new-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+starred	render	BSD-3-Clause
+starred-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+starship	Vibecons monogram St	BSD-3-Clause
+start-here	Vibecons monogram Go	BSD-3-Clause
+start-here-almalinux	Vibecons monogram Alm	BSD-3-Clause
+start-here-alpine	Vibecons monogram Alp	BSD-3-Clause
+start-here-alpinelinux	Vibecons monogram Alp	BSD-3-Clause
+start-here-android	Vibecons monogram An	BSD-3-Clause
+start-here-antix	Vibecons monogram Ant	BSD-3-Clause
+start-here-arch	Vibecons monogram Arch	BSD-3-Clause
+start-here-arch-linux	Vibecons monogram Arch	BSD-3-Clause
+start-here-archlinux	Vibecons monogram Arch	BSD-3-Clause
+start-here-arcolinux	alias arcolinux	BSD-3-Clause
+start-here-artix	Vibecons monogram Art	BSD-3-Clause
+start-here-artixlinux	Vibecons monogram Art	BSD-3-Clause
+start-here-asahilinux	Vibecons monogram As	BSD-3-Clause
+start-here-bazzite	Vibecons monogram Ba	BSD-3-Clause
+start-here-beastie	Vibecons monogram FB	BSD-3-Clause
+start-here-bsd	Vibecons monogram Bs	BSD-3-Clause
+start-here-cachyos	Vibecons monogram Ca	BSD-3-Clause
+start-here-centos	Vibecons monogram Ce	BSD-3-Clause
+start-here-chromeos	Vibecons monogram OS	BSD-3-Clause
+start-here-cinnamon	Vibecons monogram Ci	BSD-3-Clause
+start-here-clearlinux	alias clearlinux	BSD-3-Clause
+start-here-debian	Vibecons monogram Deb	BSD-3-Clause
+start-here-debian-logo	Vibecons monogram Deb	BSD-3-Clause
+start-here-deepin	Vibecons monogram De	BSD-3-Clause
+start-here-devuan	Vibecons monogram Dev	BSD-3-Clause
+start-here-distributor-logo-archlinux	Vibecons monogram Arch	BSD-3-Clause
+start-here-dragonfly	Vibecons monogram Dr	BSD-3-Clause
+start-here-dragonfly-bsd	Vibecons monogram Dr	BSD-3-Clause
+start-here-dragonflybsd	Vibecons monogram Dr	BSD-3-Clause
+start-here-elementary	Vibecons monogram eOS	BSD-3-Clause
+start-here-elementary-os	Vibecons monogram eOS	BSD-3-Clause
+start-here-elementaryos	Vibecons monogram eOS	BSD-3-Clause
+start-here-endeavour	Vibecons monogram En	BSD-3-Clause
+start-here-endeavouros	Vibecons monogram En	BSD-3-Clause
+start-here-fedora	Vibecons monogram Fe	BSD-3-Clause
+start-here-fedora-kinoite	Vibecons monogram Fe	BSD-3-Clause
+start-here-fedora-logo	Vibecons monogram Fe	BSD-3-Clause
+start-here-fedora-silverblue	Vibecons monogram Fe	BSD-3-Clause
+start-here-fedora-workstation	Vibecons monogram Fe	BSD-3-Clause
+start-here-free-bsd	Vibecons monogram FB	BSD-3-Clause
+start-here-freebsd	Vibecons monogram FB	BSD-3-Clause
+start-here-freedos	alias freedos	BSD-3-Clause
+start-here-garuda	Vibecons monogram Ga	BSD-3-Clause
+start-here-garudalinux	Vibecons monogram Ga	BSD-3-Clause
+start-here-gentoo	Vibecons monogram Ge	BSD-3-Clause
+start-here-ghostbsd	Vibecons monogram Gh	BSD-3-Clause
+start-here-gnome	Vibecons monogram GN	BSD-3-Clause
+start-here-gnome-logo	Vibecons monogram GN	BSD-3-Clause
+start-here-gnu-linux	Vibecons monogram Tux	BSD-3-Clause
+start-here-guix	Vibecons monogram Gu	BSD-3-Clause
+start-here-haiku	Vibecons monogram Ha	BSD-3-Clause
+start-here-hyprland	Vibecons monogram Hyp	BSD-3-Clause
+start-here-i3	Vibecons monogram I3	BSD-3-Clause
+start-here-kali	Vibecons monogram Ka	BSD-3-Clause
+start-here-kali-linux	Vibecons monogram Ka	BSD-3-Clause
+start-here-kalilinux	Vibecons monogram Ka	BSD-3-Clause
+start-here-kde	Vibecons monogram Kd	BSD-3-Clause
+start-here-kde-plasma	Vibecons monogram Kd	BSD-3-Clause
+start-here-kubuntu	Vibecons monogram Kub	BSD-3-Clause
+start-here-linux	Vibecons monogram Tux	BSD-3-Clause
+start-here-linux-mint	Vibecons monogram LM	BSD-3-Clause
+start-here-linuxfromscratch	alias linuxfromscratch	BSD-3-Clause
+start-here-linuxlite	Vibecons monogram LL	BSD-3-Clause
+start-here-linuxmint	Vibecons monogram LM	BSD-3-Clause
+start-here-lubuntu	Vibecons monogram Lub	BSD-3-Clause
+start-here-lxqt	Vibecons monogram Lx	BSD-3-Clause
+start-here-manjaro	Vibecons monogram Man	BSD-3-Clause
+start-here-mate	Vibecons monogram Mat	BSD-3-Clause
+start-here-midnightbsd	Vibecons monogram Mi	BSD-3-Clause
+start-here-mint	Vibecons monogram LM	BSD-3-Clause
+start-here-mx	Vibecons monogram Mx	BSD-3-Clause
+start-here-mxlinux	Vibecons monogram Mx	BSD-3-Clause
+start-here-net-bsd	Vibecons monogram NB	BSD-3-Clause
+start-here-netbsd	Vibecons monogram NB	BSD-3-Clause
+start-here-nixos	Vibecons monogram Nix	BSD-3-Clause
+start-here-nobara	Vibecons monogram No	BSD-3-Clause
+start-here-nobaralinux	Vibecons monogram No	BSD-3-Clause
+start-here-ol	Vibecons monogram Or	BSD-3-Clause
+start-here-open-bsd	Vibecons monogram OB	BSD-3-Clause
+start-here-openbsd	Vibecons monogram OB	BSD-3-Clause
+start-here-opensolaris	alias opensolaris	BSD-3-Clause
+start-here-opensuse	Vibecons monogram SUS	BSD-3-Clause
+start-here-opensuse-leap	Vibecons monogram Opp	BSD-3-Clause
+start-here-opensuse-linux	Vibecons monogram SUS	BSD-3-Clause
+start-here-opensuse-logo	Vibecons monogram SUS	BSD-3-Clause
+start-here-opensuse-tumbleweed	Vibecons monogram Open	BSD-3-Clause
+start-here-opensuseleap	Vibecons monogram Opp	BSD-3-Clause
+start-here-opensusetumbleweed	Vibecons monogram Open	BSD-3-Clause
+start-here-oracle-linux	Vibecons monogram Or	BSD-3-Clause
+start-here-oraclelinux	Vibecons monogram Or	BSD-3-Clause
+start-here-parrot	Vibecons monogram Pa	BSD-3-Clause
+start-here-parrotsecurity	Vibecons monogram Pa	BSD-3-Clause
+start-here-plasma	Vibecons monogram Kd	BSD-3-Clause
+start-here-pop	Vibecons monogram Pop	BSD-3-Clause
+start-here-pop-os	Vibecons monogram Pop	BSD-3-Clause
+start-here-popos	Vibecons monogram Pop	BSD-3-Clause
+start-here-postmarketos	Vibecons monogram Post	BSD-3-Clause
+start-here-puffy	Vibecons monogram OB	BSD-3-Clause
+start-here-raspberry-pi-os	Vibecons monogram Ras	BSD-3-Clause
+start-here-raspberrypi	Vibecons monogram Ras	BSD-3-Clause
+start-here-raspbian	Vibecons monogram Ras	BSD-3-Clause
+start-here-red-hat	Vibecons monogram Red	BSD-3-Clause
+start-here-redhat	Vibecons monogram Red	BSD-3-Clause
+start-here-redhat-tux	Vibecons monogram Rex	BSD-3-Clause
+start-here-redhatenterpriselinux	Vibecons monogram Red	BSD-3-Clause
+start-here-rhel	Vibecons monogram Red	BSD-3-Clause
+start-here-rocky	Vibecons monogram Ro	BSD-3-Clause
+start-here-rockylinux	Vibecons monogram Ro	BSD-3-Clause
+start-here-slackware	Vibecons monogram Sla	BSD-3-Clause
+start-here-solus	Vibecons monogram Sol	BSD-3-Clause
+start-here-steam-os	Vibecons monogram Sts	BSD-3-Clause
+start-here-steamos	Vibecons monogram Sts	BSD-3-Clause
+start-here-suse	Vibecons monogram Su	BSD-3-Clause
+start-here-sway	Vibecons monogram Sw	BSD-3-Clause
+start-here-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+start-here-tails	Vibecons monogram Ta	BSD-3-Clause
+start-here-truenas	Vibecons monogram Tr	BSD-3-Clause
+start-here-tux	Vibecons monogram Tux	BSD-3-Clause
+start-here-ubuntu	Vibecons monogram Ub	BSD-3-Clause
+start-here-ubuntu-logo	Vibecons monogram Ub	BSD-3-Clause
+start-here-ubuntu-mate	Vibecons monogram Ubu	BSD-3-Clause
+start-here-ubuntu-studio	Vibecons monogram Ubo	BSD-3-Clause
+start-here-ubuntumate	Vibecons monogram Ubu	BSD-3-Clause
+start-here-ubuntustudio	Vibecons monogram Ubo	BSD-3-Clause
+start-here-void	Vibecons monogram Vo	BSD-3-Clause
+start-here-voidlinux	Vibecons monogram Vo	BSD-3-Clause
+start-here-wayland	Vibecons monogram Way	BSD-3-Clause
+start-here-xfce	Vibecons monogram Xf	BSD-3-Clause
+start-here-xfce4	Vibecons monogram Xf	BSD-3-Clause
+start-here-xorg	alias xorg	BSD-3-Clause
+start-here-xubuntu	Vibecons monogram Xu	BSD-3-Clause
+start-here-zorin	Vibecons monogram Zor	BSD-3-Clause
+start-here-zorin-os	Vibecons monogram Zor	BSD-3-Clause
+start-here-zorinos	Vibecons monogram Zor	BSD-3-Clause
+steam	Vibecons monogram Ste	BSD-3-Clause
+steam-os	Vibecons monogram Sts	BSD-3-Clause
+steamdeck	Vibecons monogram Stk	BSD-3-Clause
+steamos	Vibecons monogram Sts	BSD-3-Clause
+stylus	render	BSD-3-Clause
+subl	Vibecons monogram ST	BSD-3-Clause
+sublime-text	Vibecons monogram ST	BSD-3-Clause
+sublime_text	Vibecons monogram ST	BSD-3-Clause
+suse	Vibecons monogram Su	BSD-3-Clause
+svelte	Vibecons monogram Sv	BSD-3-Clause
+sway	Vibecons monogram Sw	BSD-3-Clause
+swift	Vibecons monogram Swi	BSD-3-Clause
+syncthing	Vibecons monogram Sy	BSD-3-Clause
+system-file-manager	alias org.gnome.Nautilus	BSD-3-Clause
+system-file-manager-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+system-help	render	BSD-3-Clause
+system-help-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+system-lock-screen	alias changes-prevent	BSD-3-Clause
+system-lock-screen-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+system-log-out	composite preferences-system go-next	BSD-3-Clause
+system-log-out-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+system-log-out-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+system-log-out-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+system-reboot-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+system-run	composite preferences-system media-playback-start	BSD-3-Clause
+system-run-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+system-search	alias edit-find	BSD-3-Clause
+system-search-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+system-shutdown	render	BSD-3-Clause
+system-shutdown-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+system-software-install	Vibecons monogram Apps	BSD-3-Clause
+system-software-install-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+system-software-update	composite preferences-system view-refresh	BSD-3-Clause
+system-switch-user-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+system-switch-user-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+system-switch-user-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+system-users	render	BSD-3-Clause
+system-users-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+tab-new	composite window-new list-add	BSD-3-Clause
+tab-new-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+tabby	illustrated	BSD-3-Clause
+tablet-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+tails	Vibecons monogram Ta	BSD-3-Clause
+tailscale	Vibecons monogram Tai	BSD-3-Clause
+task-due	composite edit-paste org.gnome.clocks	BSD-3-Clause
+task-due-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+task-past-due	composite edit-paste dialog-error	BSD-3-Clause
+task-past-due-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+tcl	Vibecons monogram Tc	BSD-3-Clause
+teamspeak	Vibecons monogram Te	BSD-3-Clause
+teamviewer	Vibecons monogram Tea	BSD-3-Clause
+telegram	Vibecons monogram Tg	BSD-3-Clause
+telegram-desktop	Vibecons monogram Tg	BSD-3-Clause
+tensorflow	Vibecons monogram Ten	BSD-3-Clause
+terminator	illustrated	BSD-3-Clause
+terminology	illustrated	BSD-3-Clause
+terraform	Vibecons monogram Ter	BSD-3-Clause
+text-coffeescript	Vibecons monogram Cof	BSD-3-Clause
+text-css	Vibecons monogram CSS	BSD-3-Clause
+text-editor-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+text-html	Vibecons monogram H5	BSD-3-Clause
+text-javascript	Vibecons monogram JS	BSD-3-Clause
+text-jsx	Vibecons monogram Re	BSD-3-Clause
+text-markdown	Vibecons monogram Mar	BSD-3-Clause
+text-plain	alias text-x-generic	BSD-3-Clause
+text-rust	Vibecons monogram Rs	BSD-3-Clause
+text-tsx	Vibecons monogram Re	BSD-3-Clause
+text-typescript	Vibecons monogram TS	BSD-3-Clause
+text-x-asm	alias assembly	BSD-3-Clause
+text-x-assembly	alias assembly	BSD-3-Clause
+text-x-c	Vibecons monogram C	BSD-3-Clause
+text-x-c++	Vibecons monogram C++	BSD-3-Clause
+text-x-c++hdr	Vibecons monogram C++	BSD-3-Clause
+text-x-c++src	Vibecons monogram C++	BSD-3-Clause
+text-x-chdr	Vibecons monogram C	BSD-3-Clause
+text-x-clojure	Vibecons monogram Clo	BSD-3-Clause
+text-x-cmake	Vibecons monogram Cm	BSD-3-Clause
+text-x-cobol	Vibecons monogram Co	BSD-3-Clause
+text-x-common-lisp	Vibecons monogram Com	BSD-3-Clause
+text-x-cpp	Vibecons monogram C++	BSD-3-Clause
+text-x-cs	Vibecons monogram C#	BSD-3-Clause
+text-x-csharp	Vibecons monogram C#	BSD-3-Clause
+text-x-csrc	Vibecons monogram C	BSD-3-Clause
+text-x-dart	Vibecons monogram Dar	BSD-3-Clause
+text-x-dockerfile	Vibecons monogram Dk	BSD-3-Clause
+text-x-elixir	Vibecons monogram Eli	BSD-3-Clause
+text-x-erlang	Vibecons monogram Er	BSD-3-Clause
+text-x-fortran	Vibecons monogram Fo	BSD-3-Clause
+text-x-fsharp	Vibecons monogram Fs	BSD-3-Clause
+text-x-generic	render	BSD-3-Clause
+text-x-generic-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+text-x-generic-template	composite text-x-generic edit-copy	BSD-3-Clause
+text-x-go	Vibecons monogram Goo	BSD-3-Clause
+text-x-gosrc	Vibecons monogram Goo	BSD-3-Clause
+text-x-groovy	Vibecons monogram Gro	BSD-3-Clause
+text-x-haskell	Vibecons monogram Has	BSD-3-Clause
+text-x-java	Vibecons monogram Jv	BSD-3-Clause
+text-x-java-source	Vibecons monogram Jv	BSD-3-Clause
+text-x-javascript	Vibecons monogram JS	BSD-3-Clause
+text-x-julia	Vibecons monogram Ju	BSD-3-Clause
+text-x-kotlin	Vibecons monogram Kot	BSD-3-Clause
+text-x-less	Vibecons monogram Le	BSD-3-Clause
+text-x-lisp	Vibecons monogram Com	BSD-3-Clause
+text-x-lua	Vibecons monogram Lu	BSD-3-Clause
+text-x-markdown	Vibecons monogram Mar	BSD-3-Clause
+text-x-matlab	Vibecons monogram Mab	BSD-3-Clause
+text-x-nim	Vibecons monogram Ni	BSD-3-Clause
+text-x-objc++src	Vibecons monogram Ob	BSD-3-Clause
+text-x-objcsrc	Vibecons monogram Ob	BSD-3-Clause
+text-x-ocaml	Vibecons monogram Oc	BSD-3-Clause
+text-x-octave	Vibecons monogram Oct	BSD-3-Clause
+text-x-pascal	Vibecons monogram Pas	BSD-3-Clause
+text-x-patch	Vibecons monogram Git	BSD-3-Clause
+text-x-perl	Vibecons monogram Pe	BSD-3-Clause
+text-x-php	Vibecons monogram PHP	BSD-3-Clause
+text-x-powershell	Vibecons monogram Pow	BSD-3-Clause
+text-x-preview	composite text-x-generic edit-find	BSD-3-Clause
+text-x-python	Vibecons monogram Py	BSD-3-Clause
+text-x-python-script	Vibecons monogram Py	BSD-3-Clause
+text-x-python3	Vibecons monogram Py	BSD-3-Clause
+text-x-r	Vibecons monogram R	BSD-3-Clause
+text-x-r-source	Vibecons monogram R	BSD-3-Clause
+text-x-ruby	Vibecons monogram Rb	BSD-3-Clause
+text-x-rust	Vibecons monogram Rs	BSD-3-Clause
+text-x-sass	Vibecons monogram Sas	BSD-3-Clause
+text-x-scala	Vibecons monogram Sc	BSD-3-Clause
+text-x-scheme	Vibecons monogram Sch	BSD-3-Clause
+text-x-script	composite text-x-generic utilities-terminal	BSD-3-Clause
+text-x-scss	Vibecons monogram Sas	BSD-3-Clause
+text-x-sh	Vibecons monogram Sh	BSD-3-Clause
+text-x-shellscript	Vibecons monogram Sh	BSD-3-Clause
+text-x-sql	alias sql	BSD-3-Clause
+text-x-swift	Vibecons monogram Swi	BSD-3-Clause
+text-x-tcl	Vibecons monogram Tc	BSD-3-Clause
+text-x-tex	Vibecons monogram Lat	BSD-3-Clause
+text-x-toml	Vibecons monogram To	BSD-3-Clause
+text-x-typescript	Vibecons monogram TS	BSD-3-Clause
+text-x-vim	Vibecons monogram Vim	BSD-3-Clause
+text-x-vue	Vibecons monogram Vu	BSD-3-Clause
+text-x-zig	Vibecons monogram Zi	BSD-3-Clause
+text-x-zsh	Vibecons monogram Zs	BSD-3-Clause
+text-xml	Vibecons monogram Xm	BSD-3-Clause
+text-yaml	Vibecons monogram Ya	BSD-3-Clause
+thorium	Vibecons monogram Th	BSD-3-Clause
+thorium-browser	Vibecons monogram Th	BSD-3-Clause
+thunderbird	Vibecons monogram Tb	BSD-3-Clause
+thunderbird-beta	Vibecons monogram Tb	BSD-3-Clause
+thunderbird-esr	Vibecons monogram Tb	BSD-3-Clause
+thunderbird-nightly	Vibecons monogram Tb	BSD-3-Clause
+thunderbolt-acquiring-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+thunderbolt-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+tidal	Vibecons monogram Ti	BSD-3-Clause
+tilix	illustrated	BSD-3-Clause
+tmux	Vibecons monogram Tm	BSD-3-Clause
+toml	Vibecons monogram To	BSD-3-Clause
+tools-check-spelling	composite text-x-generic emblem-default	BSD-3-Clause
+tools-check-spelling-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+tor-browser	Vibecons monogram Tor	BSD-3-Clause
+tor-browser-en	Vibecons monogram Tor	BSD-3-Clause
+torbrowser	Vibecons monogram Tor	BSD-3-Clause
+torbrowser-launcher	Vibecons monogram Tor	BSD-3-Clause
+torbrowser-launcher-settings	Vibecons monogram Tor	BSD-3-Clause
+totem	alias video-x-generic	BSD-3-Clause
+touch-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+touchpad-disabled-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+transmission	illustrated	BSD-3-Clause
+transmission-common	alias transmission	BSD-3-Clause
+transmission-gtk	alias transmission	BSD-3-Clause
+transmission-gtk3	alias transmission	BSD-3-Clause
+transmission-gtk4	alias transmission	BSD-3-Clause
+transmission-qt	alias transmission	BSD-3-Clause
+trophy-bronze	finish trophy-gold	BSD-3-Clause
+trophy-gold	render	BSD-3-Clause
+trophy-silver	finish trophy-gold	BSD-3-Clause
+truenas	Vibecons monogram Tr	BSD-3-Clause
+tux	Vibecons monogram Tux	BSD-3-Clause
+tv-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+tv.kodi.Kodi	Vibecons monogram Ko	BSD-3-Clause
+typescript	Vibecons monogram TS	BSD-3-Clause
+typora	monogram typora	BSD-3-Clause
+ubuntu	Vibecons monogram Ub	BSD-3-Clause
+ubuntu-logo	Vibecons monogram Ub	BSD-3-Clause
+ubuntu-mate	Vibecons monogram Ubu	BSD-3-Clause
+ubuntu-studio	Vibecons monogram Ubo	BSD-3-Clause
+ubuntumate	Vibecons monogram Ubu	BSD-3-Clause
+ubuntustudio	Vibecons monogram Ubo	BSD-3-Clause
+ungoogled-chromium	Vibecons monogram Un	BSD-3-Clause
+ungoogledchromium	Vibecons monogram Un	BSD-3-Clause
+uninterruptible-power-supply	render	BSD-3-Clause
+uninterruptible-power-supply-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+unity	Vibecons monogram Uni	BSD-3-Clause
+unrealengine	Vibecons monogram Unr	BSD-3-Clause
+urxvt	illustrated	BSD-3-Clause
+us.zoom.Zoom	Vibecons monogram Zo	BSD-3-Clause
+user-available	composite avatar-default emblem-default	BSD-3-Clause
+user-available-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-away	composite avatar-default org.gnome.clocks	BSD-3-Clause
+user-away-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-bookmarks	render	BSD-3-Clause
+user-bookmarks-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-busy	composite avatar-default list-remove	BSD-3-Clause
+user-busy-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-desktop	alias computer	BSD-3-Clause
+user-desktop-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-home	render	BSD-3-Clause
+user-home-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-idle	composite avatar-default org.gnome.clocks	BSD-3-Clause
+user-idle-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-info	composite avatar-default dialog-information	BSD-3-Clause
+user-info-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-invisible	composite avatar-default dialog-question	BSD-3-Clause
+user-invisible-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-not-tracked-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-offline	composite avatar-default window-close	BSD-3-Clause
+user-offline-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-status-pending-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-trash	render	BSD-3-Clause
+user-trash-full	render	BSD-3-Clause
+user-trash-full-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+user-trash-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+utilities-terminal	render	BSD-3-Clause
+utilities-terminal-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+uxterm	alias xterm	BSD-3-Clause
+value-decrease-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+value-increase-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+vibecons-classic-kgx	original variant kgx	BSD-3-Clause
+vibecons-classic-text-html	original variant text-html	BSD-3-Clause
+video-display	alias computer	BSD-3-Clause
+video-display-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+video-joined-displays-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+video-mp4	alias video-x-generic	BSD-3-Clause
+video-single-display-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+video-webm	alias video-x-generic	BSD-3-Clause
+video-x-generic	render	BSD-3-Clause
+video-x-generic-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+video-x-matroska	alias video-x-generic	BSD-3-Clause
+view-app-grid-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-conceal-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-continuous-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-dual-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-fullscreen	render	BSD-3-Clause
+view-fullscreen-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-grid-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-list-bullet-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-list-bullet-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-list-bullet-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+view-list-ordered-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-list-ordered-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-list-ordered-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+view-list-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-list-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-list-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+view-mirror-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-more-horizontal-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-more-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-paged-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-paged-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-paged-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+view-pin-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-refresh	render	BSD-3-Clause
+view-refresh-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-restore	render	BSD-3-Clause
+view-restore-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-reveal-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-sort-ascending	relief GNOME	CC-BY-SA-3.0-US
+view-sort-ascending-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-sort-ascending-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-sort-ascending-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+view-sort-descending	relief GNOME	CC-BY-SA-3.0-US
+view-sort-descending-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-sort-descending-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-sort-descending-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+view-wrapped-rtl-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-wrapped-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+view-wrapped-symbolic-rtl	GNOME symbolic	CC-BY-SA-3.0-US
+vim	Vibecons monogram Vim	BSD-3-Clause
+virtualbox	Vibecons monogram Vir	BSD-3-Clause
+virtualbox-vbox	Vibecons monogram Vir	BSD-3-Clause
+visual-studio	Vibecons monogram Vis	BSD-3-Clause
+visual-studio-code	Vibecons monogram VS	BSD-3-Clause
+visualbasic	Vibecons monogram Vic	BSD-3-Clause
+visualstudio	Vibecons monogram Vis	BSD-3-Clause
+vivaldi	Vibecons monogram Vi	BSD-3-Clause
+vivaldi-snapshot	Vibecons monogram Vi	BSD-3-Clause
+vivaldi-stable	Vibecons monogram Vi	BSD-3-Clause
+vlang	Vibecons monogram Vl	BSD-3-Clause
+vlc	Vibecons monogram VL	BSD-3-Clause
+vmware	Vibecons monogram Vm	BSD-3-Clause
+void	Vibecons monogram Vo	BSD-3-Clause
+voidlinux	Vibecons monogram Vo	BSD-3-Clause
+vscode	Vibecons monogram VS	BSD-3-Clause
+vscodium	Vibecons monogram VSC	BSD-3-Clause
+vuedotjs	Vibecons monogram Vu	BSD-3-Clause
+vuejs	Vibecons monogram Vu	BSD-3-Clause
+vuze	monogram vuze	BSD-3-Clause
+warp	Vibecons monogram Wa	BSD-3-Clause
+warp-terminal	Vibecons monogram Wa	BSD-3-Clause
+waterfox	Vibecons monogram Wf	BSD-3-Clause
+waterfox-bin	Vibecons monogram Wf	BSD-3-Clause
+waterfox-classic	Vibecons monogram Wf	BSD-3-Clause
+waterfox-current	Vibecons monogram Wf	BSD-3-Clause
+wayland	Vibecons monogram Way	BSD-3-Clause
+weather-clear-night-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+weather-clear-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+weather-few-clouds-night-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+weather-few-clouds-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+weather-fog-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+weather-overcast-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+weather-severe-alert-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+weather-showers-scattered-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+weather-showers-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+weather-snow-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+weather-storm-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+weather-tornado-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+weather-windy-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+web-browser	render	BSD-3-Clause
+web-browser-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+webassembly	Vibecons monogram We	BSD-3-Clause
+webstorm	Vibecons monogram Web	BSD-3-Clause
+wezterm	Vibecons monogram Wez	BSD-3-Clause
+whatsapp	Vibecons monogram Wh	BSD-3-Clause
+window-close	render	BSD-3-Clause
+window-close-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+window-maximize-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+window-minimize-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+window-new	render	BSD-3-Clause
+window-new-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+window-restore-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+windowsterminal	monogram windowsterminal	BSD-3-Clause
+wine	illustrated	BSD-3-Clause
+wine-staging	alias wine	BSD-3-Clause
+wine-winecfg	alias wine	BSD-3-Clause
+wine32	alias wine	BSD-3-Clause
+wine64	alias wine	BSD-3-Clause
+winecfg	alias wine	BSD-3-Clause
+winehq	alias wine	BSD-3-Clause
+winscp	monogram winscp	BSD-3-Clause
+wireguard	Vibecons monogram Wi	BSD-3-Clause
+wolfram	Vibecons monogram Wo	BSD-3-Clause
+writerside	monogram writerside	BSD-3-Clause
+x-office-address-book	render	BSD-3-Clause
+x-office-address-book-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+x-office-addressbook	alias x-office-address-book	BSD-3-Clause
+x-office-calendar	render	BSD-3-Clause
+x-office-calendar-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+x-office-document	render	BSD-3-Clause
+x-office-document-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+x-office-document-template	composite x-office-document edit-copy	BSD-3-Clause
+x-office-drawing	render	BSD-3-Clause
+x-office-drawing-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+x-office-drawing-template	composite x-office-drawing edit-copy	BSD-3-Clause
+x-office-presentation	render	BSD-3-Clause
+x-office-presentation-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+x-office-presentation-template	composite x-office-presentation edit-copy	BSD-3-Clause
+x-office-spreadsheet	render	BSD-3-Clause
+x-office-spreadsheet-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+x-office-spreadsheet-template	composite x-office-spreadsheet edit-copy	BSD-3-Clause
+x-package-repository	composite package-x-generic web-browser	BSD-3-Clause
+xbox	monogram xbox	BSD-3-Clause
+xcode	Vibecons monogram XC	BSD-3-Clause
+xfce	Vibecons monogram Xf	BSD-3-Clause
+xfce-terminal	Vibecons monogram Xfc	BSD-3-Clause
+xfce4	Vibecons monogram Xf	BSD-3-Clause
+xfce4-terminal	Vibecons monogram Xfc	BSD-3-Clause
+xml	Vibecons monogram Xm	BSD-3-Clause
+xorg	monogram xorg	BSD-3-Clause
+xterm	illustrated	BSD-3-Clause
+xterm-color	alias xterm	BSD-3-Clause
+xubuntu	Vibecons monogram Xu	BSD-3-Clause
+yakuake	illustrated	BSD-3-Clause
+yaml	Vibecons monogram Ya	BSD-3-Clause
+yandex-browser	Vibecons monogram Yan	BSD-3-Clause
+yandex-browser-stable	Vibecons monogram Yan	BSD-3-Clause
+yandexbrowser	Vibecons monogram Yan	BSD-3-Clause
+yelp	alias system-help	BSD-3-Clause
+zed	Vibecons monogram Ze	BSD-3-Clause
+zed-editor	Vibecons monogram Ze	BSD-3-Clause
+zed-preview	Vibecons monogram Ze	BSD-3-Clause
+zeditor	Vibecons monogram Ze	BSD-3-Clause
+zellij	monogram zellij	BSD-3-Clause
+zen	Vibecons monogram Zen	BSD-3-Clause
+zen-browser	Vibecons monogram Zen	BSD-3-Clause
+zen-browser-bin	Vibecons monogram Zen	BSD-3-Clause
+zig	Vibecons monogram Zi	BSD-3-Clause
+zoom	Vibecons monogram Zo	BSD-3-Clause
+zoom-fit-best	composite edit-find view-fullscreen	BSD-3-Clause
+zoom-fit-best-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+zoom-in	composite edit-find list-add	BSD-3-Clause
+zoom-in-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+zoom-original	composite edit-find dialog-information	BSD-3-Clause
+zoom-original-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+zoom-out	composite edit-find list-remove	BSD-3-Clause
+zoom-out-symbolic	GNOME symbolic	CC-BY-SA-3.0-US
+zorin	Vibecons monogram Zor	BSD-3-Clause
+zorin-os	Vibecons monogram Zor	BSD-3-Clause
+zorinos	Vibecons monogram Zor	BSD-3-Clause
+zotero	Vibecons monogram Zot	BSD-3-Clause
+zsh	Vibecons monogram Zs	BSD-3-Clause

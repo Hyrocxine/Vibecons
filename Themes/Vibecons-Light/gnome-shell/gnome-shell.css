@@ -1,0 +1,23 @@
+#panel { background-gradient-direction:vertical; background-gradient-start:#ffffff; background-gradient-end:#c7d2e2; background-color:#c7d2e2; color:#202e45; border-bottom:1px solid #90a1b9; box-shadow:0 2px 5px rgba(0,18,45,0.25); }
+#panel .panel-button {color:#202e45;border-radius:10px;margin:2px;}
+#panel .panel-button:hover, #panel .panel-button:active, #panel .panel-button:checked,
+.quick-toggle:checked,.button.default,.button.suggested-action,.workspace-thumbnail-indicator,.calendar .calendar-today {
+ background-color:#006ce8;background-gradient-direction:vertical;background-gradient-start:#46bbff;background-gradient-end:#0055cb;
+ color:white;box-shadow:inset 0 1px 2px rgba(255,255,255,0.62);border-radius:12px;
+}
+.popup-menu-content,.quick-settings,.notification-banner,.message-list,.calendar,.modal-dialog,.osd-window,.switcher-list,.search-section-content,.dash-background,.app-folder-dialog {
+ background-color:#ffffff;color:#202e45;border:1px solid #90a1b9;border-radius:18px;box-shadow:0 6px 18px rgba(0,16,40,0.28);
+}
+.popup-menu-item,.message,.calendar .calendar-day-base,.quick-toggle,.modal-dialog-button,.button {color:#202e45;}
+.popup-menu-item:focus,.popup-menu-item:hover,.popup-menu-item:active,.message:hover,.calendar .calendar-day-base:hover,.dash-item-container .overview-icon:hover {background-color:#dcedff;color:#202e45;border-radius:10px;}
+.quick-toggle,.button,.modal-dialog-button,.message {
+ background-color:#e2eaf5;border:1px solid #bac8da;border-radius:13px;
+}
+.quick-toggle:hover,.button:hover,.modal-dialog-button:hover {border-color:#0064d6;}
+.quick-slider .slider,.slider {color:#eef6ff;-barlevel-active-background-color:#087aff;-barlevel-background-color:#b0bfd0;}
+.search-entry,.run-dialog-entry,.prompt-dialog-password-entry {background-color:#ffffff;border:1px solid #90a1b9;color:#202e45;border-radius:14px;box-shadow:inset 0 2px 3px rgba(0,17,50,0.2);}
+.search-entry:focus,.run-dialog-entry:focus {border-color:#0064d6;}
+.dash-background {background-gradient-direction:vertical;background-gradient-start:#ffffff;background-gradient-end:#c7d2e2;border-radius:24px;}
+.dash-label,.osd-window,.switcher-list .item-box {color:#202e45;}
+.show-apps .overview-icon,.dash-item-container .overview-icon {color:#202e45;border-radius:13px;}
+.app-well-app-running-dot {background-color:#188fff;}

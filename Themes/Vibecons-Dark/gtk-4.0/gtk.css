@@ -1,0 +1,112 @@
+@import url("resource:///org/gtk/libgtk/theme/Default/gtk-dark.css");
+/* Vibecons — shared widget surfaces */
+@define-color theme_bg_color #17202f;
+@define-color theme_fg_color #eef5ff;
+@define-color theme_base_color #26354b;
+@define-color theme_text_color #eef5ff;
+@define-color theme_selected_bg_color #076fe0;
+@define-color theme_selected_fg_color white;
+@define-color window_bg_color #17202f;
+@define-color window_fg_color #eef5ff;
+@define-color view_bg_color #26354b;
+@define-color view_fg_color #eef5ff;
+@define-color headerbar_bg_color #283449;
+@define-color headerbar_fg_color #eef5ff;
+@define-color accent_bg_color #076fe0;
+@define-color accent_fg_color white;
+@define-color accent_color #80c8ff;
+@define-color card_bg_color #26354b;
+@define-color card_fg_color #eef5ff;
+@define-color borders #39495e;
+window.background, .background, dialog, .view, iconview, textview, textview text, list, gridview, listview, stack.view {
+ background-color:#17202f; color:#eef5ff;
+}
+window.csd { border-radius:19px; }
+window.maximized, window.fullscreen, window.tiled { border-radius:0; }
+headerbar, .titlebar, .toolbar, toolbar, .navigation-sidebar headerbar {
+ color:#eef5ff; background-color:#283449;
+ background-image:linear-gradient(to bottom,#58677e,#405067 51%,#283449);
+ border-bottom:1px solid #0b1422; box-shadow:inset 0 1px rgba(255,255,255,.26);
+}
+headerbar { padding:5px 10px; min-height:44px; }
+headerbar .title, .heading { font-weight:bold; }
+headerbar .subtitle, .dim-label, .caption { color:#adc0db; }
+headerbar:backdrop { background-image:linear-gradient(#405067,#283449); }
+button, button.flat:hover, spinbutton button, combobox button, headerbar button, .toolbar button, toolbar button {
+ color:#eef5ff; background-color:#283449;
+ background-image:linear-gradient(to bottom,#58677e,#405067 46%,#283449 55%,#344259);
+ border:1px solid #0b1422; border-radius:10px; padding:5px 11px;
+ box-shadow:inset 0 1px 2px rgba(255,255,255,.26),0 1px 2px rgba(8,28,56,.22);
+ text-shadow:none;
+}
+button.image-button, button.circular { padding:6px; }
+button.circular, button.titlebutton, windowcontrols button { border-radius:100px; }
+button.flat, .sidebar button.flat, .osd button.flat { background:none;box-shadow:none;border-color:transparent; }
+headerbar button.flat, .toolbar button.flat { background-image:linear-gradient(#58677e,#405067 46%,#283449 54%,#344259);border:1px solid #0b1422;box-shadow:inset 0 1px rgba(255,255,255,.26); }
+button:hover { border-color:#80c8ff;box-shadow:inset 0 1px 2px rgba(255,255,255,.26),0 0 3px rgba(13,131,255,.45); }
+.linked.horizontal > button:not(:first-child) { border-top-left-radius:0;border-bottom-left-radius:0; }
+.linked.horizontal > button:not(:last-child) { border-top-right-radius:0;border-bottom-right-radius:0; }
+button:checked, button.flat:checked, headerbar button:checked, button.suggested-action, button.default, switch:checked,
+.sidebar row:selected, .navigation-sidebar row:selected, placessidebar row:selected, .sidebar row:selected:hover,
+check:checked, radio:checked, check:indeterminate, scale highlight, progressbar progress, levelbar block.filled {
+ color:white;background-color:#0067de;background-image:linear-gradient(to bottom,#60ccff,#158fff 44%,#006ce8 52%,#0052c8 90%,#137cf6);border:1px solid #0053bd;
+ box-shadow:inset 0 1px 2px rgba(255,255,255,.65),inset 0 -1px 2px rgba(0,46,114,.42),0 1px 2px rgba(0,57,143,.24);
+ text-shadow:0 1px rgba(0,40,100,.42);
+}
+button.suggested-action:hover,button:checked:hover {background-image:linear-gradient(#86dcff,#299bff 45%,#087cf5 55%,#0458d1);}
+button:active,headerbar button:active {background-image:linear-gradient(#283449,#405067);box-shadow:inset 0 2px 4px rgba(0,25,60,.35);color:#eef5ff;}
+button.destructive-action, button.titlebutton.close, windowcontrols button.close, headerbar button.close {
+ background-color:#ca1724;background-image:radial-gradient(ellipse at 36% 18%,#ffe5dd,#ff645d 21%,#f02325 50%,#ac0510 93%);
+ color:white;border:1px solid #a5121e;box-shadow:inset 0 1px 1px rgba(255,255,255,.65),0 1px 3px rgba(10,20,50,.4);
+}
+button.titlebutton.close, windowcontrols button.close {min-width:24px;min-height:24px;padding:1px;border-radius:100px;}
+windowcontrols button.close image {background:none;color:white;box-shadow:none;padding:2px;}
+button.close:hover,button.destructive-action:hover {background-image:linear-gradient(#ff9789,#f32020,#b3000c);}
+button:disabled, switch:disabled, scale:disabled, check:disabled, radio:disabled {opacity:.52;box-shadow:none;}
+button:focus, entry:focus, switch:focus, checkbutton:focus {outline:2px solid #80c8ff;outline-offset:1px;}
+entry, spinbutton, .path-bar, .searchbar, searchbar > revealer > box {
+ background:#26354b;color:#eef5ff;border:1px solid #0b1422;border-radius:10px;
+ box-shadow:inset 0 2px 4px rgba(0,20,50,.15),0 1px rgba(255,255,255,.26);
+}
+entry {min-height:29px;padding:2px 9px;caret-color:#80c8ff;}
+entry.error {border-color:#ec3641;}
+entry.warning {border-color:#e49808;}
+selection, entry selection, textview text selection, .view:selected, treeview.view:selected, list row:selected, listview row:selected {
+ color:white;background-color:#076fe0;
+}
+iconview:selected,gridview child:selected, .view.content-view:selected {color:#80c8ff;background:#173f73;border-radius:13px;box-shadow:inset 0 0 0 1px #429cff;}
+.sidebar, .navigation-sidebar, placessidebar, placessidebar list, .sidebar list, .sidebar .view {
+ color:#eef5ff;background-color:#202c40;
+}
+.sidebar row, placessidebar row, .navigation-sidebar row {border-radius:10px;margin:2px 7px;padding:6px 8px;min-height:27px;}
+row:hover, gridview child:hover, menuitem:hover, modelbutton:hover, .sidebar row:hover {background-color:#173f73;color:#eef5ff;}
+.boxed-list, .card, frame > border {background-color:#26354b;border:1px solid #39495e;border-radius:15px;box-shadow:0 2px 4px rgba(0,18,48,.08);}
+.boxed-list > row {padding:7px 12px;min-height:38px;border-bottom:1px solid #39495e;}
+.boxed-list > row:last-child {border-bottom:0;}
+separator {background:#39495e;}
+check, radio {min-width:16px;min-height:16px;color:#eef5ff;background:linear-gradient(#283449,#58677e);border:1px solid #0b1422;border-radius:5px;}
+radio {border-radius:100px;}
+switch {background:#8394ac;border:1px solid #0b1422;box-shadow:inset 0 2px 4px rgba(0,22,58,.4);border-radius:30px;min-width:45px;min-height:24px;padding:1px;}
+switch slider,scale slider {min-width:21px;min-height:21px;border-radius:100px;border:1px solid #8292ac;
+ background:radial-gradient(circle at 36% 20%,white 14%,#e7effe 51%,#91a6c6);
+ box-shadow:0 1px 3px rgba(0,13,48,.48),inset 0 1px 1px white;
+}
+scale trough,progressbar trough,levelbar block.empty {background:#485974;border-radius:15px;box-shadow:inset 0 2px 3px rgba(0,17,50,.38);border:none;}
+scale.horizontal trough,progressbar.horizontal trough {min-height:9px;}
+scale.vertical trough,progressbar.vertical trough {min-width:9px;}
+scale.horizontal slider {margin:-7px;}
+scale.vertical slider {margin:-7px;}
+scale highlight, progressbar progress {border-radius:15px;min-height:7px;min-width:7px;}
+scrollbar {background-color:#202c40;}
+scrollbar slider {background:linear-gradient(to right,#58677e,#283449);border:1px solid #0b1422;border-radius:15px;min-width:8px;min-height:8px;}
+scrollbar slider:hover {background-image:linear-gradient(to bottom,#60ccff,#158fff 44%,#006ce8 52%,#0052c8 90%,#137cf6);}
+notebook > header {background:#202c40;border-color:#39495e;}
+notebook tab {padding:6px 12px;color:#adc0db;border-radius:10px 10px 0 0;}
+notebook tab:checked {background:#26354b;color:#eef5ff;box-shadow:inset 0 3px #168bff;}
+popover > contents {background-color:#26354b;color:#eef5ff;border:1px solid #39495e;border-radius:14px;padding:5px;}
+menuitem, modelbutton {border-radius:8px;padding:6px 10px;}
+tooltip, tooltip.background {background:#26354b;color:#eef5ff;border-radius:9px;border:1px solid #0b1422;}
+tooltip label {color:#eef5ff;}
+link, button.link {color:#80c8ff;}
+progressbar.horizontal progress { min-height:9px; border:0; } progressbar.vertical progress { min-width:9px; border:0; }
+entry:focus-within {border-color:#80c8ff;} button:focus-visible {outline:2px solid #80c8ff;}

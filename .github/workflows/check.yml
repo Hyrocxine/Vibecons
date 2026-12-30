@@ -1,0 +1,24 @@
+name: Check release
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -r requirements.txt
+          .venv/bin/python tools/build.py
+          .venv/bin/python tests/archive.py
+          .venv/bin/python tests/upgrade.py
+          mkdir -p "$RUNNER_TEMP/vibecons-test"
+          tar -xzf dist/Vibecons-*.tar.gz -C "$RUNNER_TEMP/vibecons-test"
+          cd "$RUNNER_TEMP/vibecons-test/Vibecons"
+          export XDG_DATA_HOME="$RUNNER_TEMP/vibecons-data"
+          ./install.sh
+          ./install.sh verify
+          ./uninstall.sh
