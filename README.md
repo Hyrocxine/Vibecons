@@ -1,8 +1,10 @@
-# Vibecons 0.9.0 Beta 2
+<h1 align="center">Vibecons 0.9.0 Beta 2</h1>
+
+<p align="center">
+  <img src="Previews/icons.png" alt="Icon sample from this release" width="640">
+</p>
 
 Glossy desktop icons, animated hourglasses and polished controls for GNOME.
-
-![Icon sample from this release](Previews/icons.png)
 
 **[Download Vibecons 0.9.0 Beta 2 for GNOME](https://github.com/Hyrocxine/Vibecons/releases/download/v0.9.0-beta.2/Vibecons-0.9.0-beta.2.tar.gz)** · [Standalone downloads and checksums](https://github.com/Hyrocxine/Vibecons/releases/tag/v0.9.0-beta.2)
 
